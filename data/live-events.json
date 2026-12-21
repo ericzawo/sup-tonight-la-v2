@@ -1,23 +1,24 @@
 {
-  "updatedAt": "2026-12-20T18:58:50.367Z",
+  "updatedAt": "2026-12-21T01:44:58.916Z",
   "weather": {
-    "tempF": 62,
-    "feelsLikeF": 60,
-    "windMph": 5,
-    "condition": "Clear Night",
-    "isDay": false
+    "tempF": 63,
+    "feelsLikeF": 62,
+    "windMph": 6,
+    "condition": "Mostly Clear",
+    "isDay": false,
+    "updatedAt": "2026-12-20T17:30"
   },
   "liveSourcesFetched": {
     "residentAdvisor": 28,
     "hz19": 0,
-    "luma": 19,
+    "luma": 21,
     "foundersTech": 10,
     "camberPlaces": 11,
     "lodgeRoom": 10,
     "teragram": 6,
     "bellwether": 6,
     "veniceWest": 8,
-    "largo": 12,
+    "largo": 0,
     "dynastyTypewriter": 9,
     "elysianTheater": 7,
     "substacks": 0,
@@ -129,75 +130,14 @@
       "eventsParsed": 0
     }
   ],
-  "totalEvents": 137,
+  "totalEvents": 132,
   "events": [
-    {
-      "id": "ra-melt-winter-solstice",
-      "slug": "melt-winter-solstice-raphael-carrau-dtla",
-      "title": "MELT: Winter Solstice w/ Raphael Carrau, Clovis, Capes",
-      "summary": "Next Saturday's massive underground DTLA solstice gathering hosted by LA vinyl/warehouse collective MELT — already 1,300+ interested on Resident Advisor.",
-      "curatedNote": "Next-week radar alert: 1.3K+ on RA already, grab early tier tickets before price jump.",
-      "category": "warehouse",
-      "venueName": "TBA — Los Angeles",
-      "address": "Los Angeles (TBA via RA)",
-      "neighborhood": "dtla",
-      "subNeighborhood": "DTLA",
-      "lat": 34.0415,
-      "lng": -118.234,
-      "startIso": "2026-12-19T22:00:00-08:00",
-      "priceLabel": "Tickets on RA",
-      "source": "Resident Advisor",
-      "parentUrl": "https://ra.co/events/us/losangeles?startDate=2026-12-19",
-      "flyerUrl": "",
-      "tags": [
-        "1.3K+ on RA",
-        "Next Week",
-        "Underground"
-      ],
-      "hype": {
-        "score": 98,
-        "tier": "critical",
-        "rsvpCount": 1320,
-        "velocityLabel": "+92/hr",
-        "sourceMentions": 5,
-        "capacityPct": 96,
-        "sparkline": [
-          52,
-          64,
-          75,
-          83,
-          90,
-          95,
-          98
-        ]
-      },
-      "ageOrFormat": "21+",
-      "lineup": [],
-      "sources": [
-        {
-          "name": "Resident Advisor",
-          "url": "https://ra.co/events/us/losangeles?startDate=2026-12-19",
-          "kind": "primary"
-        },
-        {
-          "name": "Resident Advisor (IG)",
-          "handle": "@resident_advisor",
-          "url": "https://www.instagram.com/resident_advisor/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@resident_advisor",
-        "url": "https://www.instagram.com/resident_advisor/",
-        "label": "Resident Advisor (IG)"
-      }
-    },
     {
       "id": "ra-2578671",
       "slug": "ra-smd-nye-2578671",
       "title": "SMD - NYE",
-      "summary": "Resident Advisor LA listing featuring DJ Holographic, Juan Maclean at TBA - Downtown LA (DTLA). 1,412 people tracking this event on RA.",
-      "curatedNote": "1,412+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor LA listing featuring DJ Holographic, Juan Maclean at TBA - Downtown LA (DTLA). 1,414 people tracking this event on RA.",
+      "curatedNote": "1,414+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "TBA - Downtown LA",
       "address": "DTLA, Los Angeles",
@@ -218,13 +158,13 @@
       "flyerUrl": "https://images.ra.co/850287d572de6d456c875fe04ffb8c2b3125a529.jpg",
       "tags": [
         "RA Live",
-        "1412+ on RA",
+        "1414+ on RA",
         "DJ Holographic"
       ],
       "hype": {
         "score": 98,
         "tier": "critical",
-        "rsvpCount": 1412,
+        "rsvpCount": 1414,
         "velocityLabel": "+120/hr",
         "sourceMentions": 3,
         "capacityPct": 94,
@@ -294,7 +234,7 @@
       "hype": {
         "score": 95,
         "tier": "critical",
-        "rsvpCount": 289,
+        "rsvpCount": 290,
         "velocityLabel": "+25/hr",
         "sourceMentions": 5,
         "capacityPct": 85,
@@ -363,7 +303,7 @@
       "hype": {
         "score": 93,
         "tier": "critical",
-        "rsvpCount": 435,
+        "rsvpCount": 439,
         "velocityLabel": "+37/hr",
         "sourceMentions": 2,
         "capacityPct": 89,
@@ -395,73 +335,6 @@
         "handle": "@resident_advisor",
         "url": "https://www.instagram.com/resident_advisor/",
         "label": "Resident Advisor (IG)"
-      }
-    },
-    {
-      "id": "ra-2610057",
-      "slug": "ra-work-presents-afterhours-university-105-999999999-nekter-2610057",
-      "title": "WORK presents Afterhours University 105: 999999999, NEKTER, & Scan D",
-      "summary": "Resident Advisor LA listing featuring 999999999, NEKTER, Dara Ashrafi at TBA - Los Angeles (DTLA). 570 people tracking this event on RA.",
-      "curatedNote": "570+ RSVPs & interested on Resident Advisor.",
-      "category": "warehouse",
-      "venueName": "TBA - Los Angeles",
-      "address": "DTLA, Los Angeles",
-      "neighborhood": "dtla",
-      "subNeighborhood": "DTLA",
-      "lat": 34.04046,
-      "lng": -118.23932,
-      "startIso": "2026-12-20T06:00:00-08:00",
-      "endIso": "2026-12-20T12:00:00-08:00",
-      "priceLabel": "$30–$50",
-      "ageOrFormat": "21+",
-      "lineup": [
-        "999999999",
-        "NEKTER",
-        "Dara Ashrafi"
-      ],
-      "source": "Resident Advisor",
-      "parentUrl": "https://ra.co/events/2610057",
-      "flyerUrl": "https://images.ra.co/02ab4c566c1775a78b5a03e2d247a5a31ea89749.png",
-      "tags": [
-        "RA Live",
-        "570+ on RA",
-        "999999999"
-      ],
-      "hype": {
-        "score": 92,
-        "tier": "critical",
-        "rsvpCount": 570,
-        "velocityLabel": "+48/hr",
-        "sourceMentions": 3,
-        "capacityPct": 88,
-        "sparkline": [
-          48,
-          55,
-          63,
-          70,
-          77,
-          85,
-          92
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Resident Advisor",
-          "url": "https://ra.co/events/2610057",
-          "kind": "primary"
-        },
-        {
-          "name": "6AM / WORK (IG)",
-          "handle": "@6amgroup",
-          "url": "https://www.instagram.com/6amgroup/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@6amgroup",
-        "url": "https://www.instagram.com/6amgroup/",
-        "label": "6AM / WORK (IG)"
       }
     },
     {
@@ -598,68 +471,6 @@
       }
     },
     {
-      "id": "timeout-l-a-county-holiday-celebration",
-      "slug": "timeout-l-a-county-holiday-celebration",
-      "title": "L.A. County Holiday Celebration",
-      "summary": "Typically a Christmas Eve tradition, this Dorothy Chandler Pavilion fixture has moved up a week this year to December 20. And rather than hosting a multi-hour marathon, the 67th edition of this holiday variety show has pivoted to two free ticketed 90-minute pe",
-      "curatedNote": "Editorial highlight in Time Out Los Angeles Weekend Picks.",
-      "category": "live_music",
-      "venueName": "Downtown",
-      "address": "Downtown",
-      "neighborhood": "dtla",
-      "subNeighborhood": "DTLA",
-      "lat": 34.04247,
-      "lng": -118.23953,
-      "startIso": "2026-12-20T11:00:00-08:00",
-      "priceLabel": "Free Entry",
-      "ageOrFormat": "All Ages",
-      "lineup": [],
-      "source": "Time Out LA",
-      "parentUrl": "https://www.timeout.com/los-angeles/things-to-do/l-a-county-holiday-celebration",
-      "flyerUrl": "https://media.timeout.com/images/105542542/750/422/image.jpg",
-      "tags": [
-        "Time Out LA",
-        "Things to do",
-        "Concerts"
-      ],
-      "hype": {
-        "score": 89,
-        "tier": "high",
-        "rsvpCount": 340,
-        "velocityLabel": "+29/hr",
-        "sourceMentions": 2,
-        "capacityPct": 85,
-        "sparkline": [
-          45,
-          52,
-          60,
-          67,
-          74,
-          82,
-          89
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Time Out LA",
-          "url": "https://www.timeout.com/los-angeles/things-to-do/l-a-county-holiday-celebration",
-          "kind": "primary"
-        },
-        {
-          "name": "Time Out LA (IG)",
-          "handle": "@timeoutla",
-          "url": "https://www.instagram.com/timeoutla/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@timeoutla",
-        "url": "https://www.instagram.com/timeoutla/",
-        "label": "Time Out LA (IG)"
-      }
-    },
-    {
       "id": "timeout-los-angeles-master-chorale-messiah-sing-along",
       "slug": "timeout-los-angeles-master-chorale-messiah-sing-along",
       "title": "Los Angeles Master Chorale ‘Messiah’ Sing-Along",
@@ -722,18 +533,80 @@
       }
     },
     {
+      "id": "timeout-l-a-county-holiday-celebration",
+      "slug": "timeout-l-a-county-holiday-celebration",
+      "title": "L.A. County Holiday Celebration",
+      "summary": "Typically a Christmas Eve tradition, this Dorothy Chandler Pavilion fixture has moved up a week this year to December 20. And rather than hosting a multi-hour marathon, the 67th edition of this holiday variety show has pivoted to two free ticketed 90-minute pe",
+      "curatedNote": "Editorial highlight in Time Out Los Angeles Weekend Picks.",
+      "category": "live_music",
+      "venueName": "Concerts",
+      "address": "Concerts",
+      "neighborhood": "dtla",
+      "subNeighborhood": "DTLA",
+      "lat": 34.04194,
+      "lng": -118.23974,
+      "startIso": "2026-12-20T23:59:59-08:00",
+      "priceLabel": "Free Entry",
+      "ageOrFormat": "All Ages",
+      "lineup": [],
+      "source": "Time Out LA",
+      "parentUrl": "https://www.timeout.com/los-angeles/things-to-do/l-a-county-holiday-celebration",
+      "flyerUrl": "https://media.timeout.com/images/105542542/750/422/image.jpg",
+      "tags": [
+        "Time Out LA",
+        "Things to do",
+        "Concerts"
+      ],
+      "hype": {
+        "score": 89,
+        "tier": "high",
+        "rsvpCount": 340,
+        "velocityLabel": "+29/hr",
+        "sourceMentions": 2,
+        "capacityPct": 85,
+        "sparkline": [
+          45,
+          52,
+          60,
+          67,
+          74,
+          82,
+          89
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Time Out LA",
+          "url": "https://www.timeout.com/los-angeles/things-to-do/l-a-county-holiday-celebration",
+          "kind": "primary"
+        },
+        {
+          "name": "Time Out LA (IG)",
+          "handle": "@timeoutla",
+          "url": "https://www.instagram.com/timeoutla/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@timeoutla",
+        "url": "https://www.instagram.com/timeoutla/",
+        "label": "Time Out LA (IG)"
+      }
+    },
+    {
       "id": "timeout-nochebuena-a-christmas-spectacular",
       "slug": "timeout-nochebuena-a-christmas-spectacular",
       "title": "Nochebuena: A Christmas Spectacular",
       "summary": "Mexican folk dance company Ballet Folkl&oacute;rico de Los &Aacute;ngeles is taking the Soraya stage in Northridge once again for the 11th anniversary of this mariachi-infused holiday show, which celebrates the different regions of Mexico. The four music- and ",
       "curatedNote": "Editorial highlight in Time Out Los Angeles Weekend Picks.",
       "category": "outdoors",
-      "venueName": "Northridge",
-      "address": "Northridge",
+      "venueName": "Latin and world",
+      "address": "Latin and world",
       "neighborhood": "dtla",
       "subNeighborhood": "DTLA",
-      "lat": 34.03908,
-      "lng": -118.23973,
+      "lat": 34.04076,
+      "lng": -118.23568,
       "startIso": "2026-12-20T23:59:59-08:00",
       "priceLabel": "Ticketed (See Link)",
       "ageOrFormat": "All Ages",
@@ -819,7 +692,7 @@
       "hype": {
         "score": 89,
         "tier": "high",
-        "rsvpCount": 326,
+        "rsvpCount": 332,
         "velocityLabel": "+28/hr",
         "sourceMentions": 2,
         "capacityPct": 85,
@@ -989,136 +862,6 @@
       }
     },
     {
-      "id": "largo-gary-gulman-s-7th-hour-19",
-      "slug": "largo-gary-gulman-s-7th-hour",
-      "title": "Gary Gulman's 7th Hour @ Largo",
-      "summary": "Live comedy & variety show at Largo at the Coronet — LA's legendary no-phones room known for unannounced drop-ins. Doors 7 PM, show 8 PM.",
-      "curatedNote": "No-phones room; arrive by 7:15 PM for seat assignment at the box office.",
-      "category": "comedy",
-      "venueName": "Largo at the Coronet",
-      "address": "366 N La Cienega Blvd, Los Angeles, CA 90048",
-      "neighborhood": "hollywood",
-      "subNeighborhood": "West Hollywood",
-      "lat": 34.0764,
-      "lng": -118.3766,
-      "startIso": "2027-01-09T20:00:00-08:00",
-      "priceLabel": "$35–$45",
-      "ageOrFormat": "18+ · No Phones",
-      "lineup": [
-        "Gary Gulman's 7th Hour",
-        "Largo at the Coronet"
-      ],
-      "source": "Largo at the Coronet",
-      "parentUrl": "https://wl.seetickets.us/event/gary-gulmans-7th-hour/708057?afflky=LargoAtTheCoronet",
-      "flyerUrl": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiYWE3MmJjYTAtNTBiNS00ZTcxLTk2YmEtYjc5OWFmMWMyNWNjIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
-      "tags": [
-        "Largo",
-        "Comedy & Variety",
-        "West Hollywood"
-      ],
-      "hype": {
-        "score": 88,
-        "tier": "high",
-        "rsvpCount": 310,
-        "velocityLabel": "+26/hr",
-        "sourceMentions": 3,
-        "capacityPct": 83,
-        "sparkline": [
-          42,
-          49,
-          57,
-          64,
-          71,
-          79,
-          86
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Largo at the Coronet",
-          "url": "https://wl.seetickets.us/event/gary-gulmans-7th-hour/708057?afflky=LargoAtTheCoronet",
-          "kind": "primary"
-        },
-        {
-          "name": "Largo at the Coronet (IG)",
-          "handle": "@largolosangeles",
-          "url": "https://www.instagram.com/largolosangeles/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@largolosangeles",
-        "url": "https://www.instagram.com/largolosangeles/",
-        "label": "Largo at the Coronet (IG)"
-      }
-    },
-    {
-      "id": "dynasty-the-muppet-christmas-carol-m-1220-14",
-      "slug": "dynasty-the-muppet-christmas-carol-michael-cai",
-      "title": "The Muppet Christmas Carol — Michael Caine Tribute Screening",
-      "summary": "Live alt-comedy & variety at Dynasty Typewriter at the historic Hayworth Theatre in Westlake. Doors 1:00 pm, Show 2:00 pm.",
-      "curatedNote": "Historic Hayworth Theatre · 18+ alt-comedy room with vintage theater seating & concessions.",
-      "category": "comedy",
-      "venueName": "Dynasty Typewriter",
-      "address": "2511 Wilshire Blvd, Westlake",
-      "neighborhood": "midcity",
-      "subNeighborhood": "Westlake",
-      "lat": 34.0604,
-      "lng": -118.2801,
-      "startIso": "2026-12-20T14:00:00-08:00",
-      "priceLabel": "$20–$30 · Dynasty",
-      "ageOrFormat": "18+ · Alt-Comedy",
-      "lineup": [
-        "The Muppet Christmas Carol — Michael Caine Tribute Screening",
-        "Dynasty Typewriter"
-      ],
-      "source": "Dynasty Typewriter",
-      "parentUrl": "https://calendar.dynastytypewriter.com/shows/muppet-christmas-carol-screening-20-dec",
-      "flyerUrl": "https://cdn.prod.website-files.com/69f4d33aacf51396ee9e3cf8/6b0fa12221de94ff763bf35e_12.20_Muppet_christmas_1x1_.jpeg",
-      "tags": [
-        "Dynasty Typewriter",
-        "Alt-Comedy",
-        "Westlake"
-      ],
-      "hype": {
-        "score": 86,
-        "tier": "high",
-        "rsvpCount": 295,
-        "velocityLabel": "+25/hr",
-        "sourceMentions": 2,
-        "capacityPct": 83,
-        "sparkline": [
-          42,
-          49,
-          57,
-          64,
-          71,
-          79,
-          86
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Dynasty Typewriter",
-          "url": "https://calendar.dynastytypewriter.com/shows/muppet-christmas-carol-screening-20-dec",
-          "kind": "primary"
-        },
-        {
-          "name": "Dynasty Typewriter (IG)",
-          "handle": "@dynastytypewriter",
-          "url": "https://www.instagram.com/dynastytypewriter/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@dynastytypewriter",
-        "url": "https://www.instagram.com/dynastytypewriter/",
-        "label": "Dynasty Typewriter (IG)"
-      }
-    },
-    {
       "id": "lodgeroom-35870",
       "slug": "lodgeroom-varietopia-with-paul-f-tompkins",
       "title": "Varietopia with Paul F. Tompkins",
@@ -1249,38 +992,38 @@
       }
     },
     {
-      "id": "largo-sarah-silverman-and-friends-1221",
-      "slug": "largo-sarah-silverman-and-friends",
-      "title": "Sarah Silverman and Friends @ Largo",
-      "summary": "Live comedy & variety show at Largo at the Coronet — LA's legendary no-phones room known for unannounced drop-ins. Doors 7 PM, show 8 PM.",
-      "curatedNote": "No-phones room; arrive by 7:15 PM for seat assignment at the box office.",
+      "id": "dynasty-dina-martina-1229-19",
+      "slug": "dynasty-dina-martina",
+      "title": "DINA MARTINA",
+      "summary": "Live alt-comedy & variety at Dynasty Typewriter at the historic Hayworth Theatre in Westlake. Doors 6:00 pm, Show 7:00 pm.",
+      "curatedNote": "Historic Hayworth Theatre · 18+ alt-comedy room with vintage theater seating & concessions.",
       "category": "comedy",
-      "venueName": "Largo at the Coronet",
-      "address": "366 N La Cienega Blvd, Los Angeles, CA 90048",
-      "neighborhood": "hollywood",
-      "subNeighborhood": "West Hollywood",
-      "lat": 34.0764,
-      "lng": -118.3766,
-      "startIso": "2026-12-21T20:00:00-08:00",
-      "priceLabel": "$35–$45",
-      "ageOrFormat": "18+ · No Phones",
+      "venueName": "Dynasty Typewriter",
+      "address": "2511 Wilshire Blvd, Westlake",
+      "neighborhood": "midcity",
+      "subNeighborhood": "Westlake",
+      "lat": 34.0604,
+      "lng": -118.2801,
+      "startIso": "2026-12-29T19:00:00-08:00",
+      "priceLabel": "$20–$30 · Dynasty",
+      "ageOrFormat": "18+ · Alt-Comedy",
       "lineup": [
-        "Sarah Silverman and Friends",
-        "Largo at the Coronet"
+        "DINA MARTINA",
+        "Dynasty Typewriter"
       ],
-      "source": "Largo at the Coronet",
-      "parentUrl": "https://wl.seetickets.us/event/sarah-silverman-and-friends/713623?afflky=LargoAtTheCoronet",
-      "flyerUrl": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiODJiYzBjOGMtZjM4Yi00OGRlLTkwZTQtOTA2ZGI0ZGRmYzcyIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
+      "source": "Dynasty Typewriter",
+      "parentUrl": "https://calendar.dynastytypewriter.com/shows/dina-martina-29-dec",
+      "flyerUrl": "https://cdn.prod.website-files.com/69f4d33aacf51396ee9e3cf8/6a553b9158d44b5008be810e_xmas26_LA_Dynasty_Website_%25281%2529.jpeg",
       "tags": [
-        "Largo",
-        "Comedy & Variety",
-        "West Hollywood"
+        "Dynasty Typewriter",
+        "Alt-Comedy",
+        "Westlake"
       ],
       "hype": {
         "score": 86,
         "tier": "high",
-        "rsvpCount": 310,
-        "velocityLabel": "+26/hr",
+        "rsvpCount": 295,
+        "velocityLabel": "+25/hr",
         "sourceMentions": 2,
         "capacityPct": 83,
         "sparkline": [
@@ -1296,21 +1039,21 @@
       "realEvent": true,
       "sources": [
         {
-          "name": "Largo at the Coronet",
-          "url": "https://wl.seetickets.us/event/sarah-silverman-and-friends/713623?afflky=LargoAtTheCoronet",
+          "name": "Dynasty Typewriter",
+          "url": "https://calendar.dynastytypewriter.com/shows/dina-martina-29-dec",
           "kind": "primary"
         },
         {
-          "name": "Largo at the Coronet (IG)",
-          "handle": "@largolosangeles",
-          "url": "https://www.instagram.com/largolosangeles/",
+          "name": "Dynasty Typewriter (IG)",
+          "handle": "@dynastytypewriter",
+          "url": "https://www.instagram.com/dynastytypewriter/",
           "kind": "instagram"
         }
       ],
       "instagramPost": {
-        "handle": "@largolosangeles",
-        "url": "https://www.instagram.com/largolosangeles/",
-        "label": "Largo at the Coronet (IG)"
+        "handle": "@dynastytypewriter",
+        "url": "https://www.instagram.com/dynastytypewriter/",
+        "label": "Dynasty Typewriter (IG)"
       }
     },
     {
@@ -1383,7 +1126,7 @@
       "id": "ra-2564905",
       "slug": "ra-work-x-dirty-epic-x-hayes-cravo-n-rbak-temudo-vil-insica-2564905",
       "title": "WORK x Dirty Epic x HAYES: Cravo, Nørbak, Temudo, VIL, Insical & Ønyx",
-      "summary": "Resident Advisor LA listing featuring CRAVO, Nørbak, Temudo, VIL (PT) at TBA - Los Angeles (DTLA). 268 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring CRAVO, Nørbak, Temudo, VIL (PT) at TBA - Los Angeles (DTLA). 277 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "TBA - Los Angeles",
       "address": "DTLA, Los Angeles",
@@ -1414,8 +1157,8 @@
       "hype": {
         "score": 86,
         "tier": "high",
-        "rsvpCount": 268,
-        "velocityLabel": "+23/hr",
+        "rsvpCount": 277,
+        "velocityLabel": "+24/hr",
         "sourceMentions": 2,
         "capacityPct": 83,
         "sparkline": [
@@ -1514,71 +1257,6 @@
       }
     },
     {
-      "id": "largo-judd-apatow-friends-a-benefit-15",
-      "slug": "largo-judd-apatow-friends-a-benefit",
-      "title": "Judd Apatow & Friends - A Benefit @ Largo",
-      "summary": "Live comedy & variety show at Largo at the Coronet — LA's legendary no-phones room known for unannounced drop-ins. Doors 7 PM, show 8 PM.",
-      "curatedNote": "No-phones room; arrive by 7:15 PM for seat assignment at the box office.",
-      "category": "comedy",
-      "venueName": "Largo at the Coronet",
-      "address": "366 N La Cienega Blvd, Los Angeles, CA 90048",
-      "neighborhood": "hollywood",
-      "subNeighborhood": "West Hollywood",
-      "lat": 34.0764,
-      "lng": -118.3766,
-      "startIso": "2027-01-05T20:00:00-08:00",
-      "priceLabel": "$35–$45",
-      "ageOrFormat": "18+ · No Phones",
-      "lineup": [
-        "Judd Apatow & Friends - A Benefit",
-        "Largo at the Coronet"
-      ],
-      "source": "Largo at the Coronet",
-      "parentUrl": "https://wl.seetickets.us/event/judd-apatow-and-friends-a-benefit/714657?afflky=LargoAtTheCoronet",
-      "flyerUrl": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiMTQ1ODEzMTMtMzQ1OS00ZmVhLTg4MjgtY2FlODhlNWY5ZjBiIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
-      "tags": [
-        "Largo",
-        "Comedy & Variety",
-        "West Hollywood"
-      ],
-      "hype": {
-        "score": 86,
-        "tier": "high",
-        "rsvpCount": 310,
-        "velocityLabel": "+26/hr",
-        "sourceMentions": 2,
-        "capacityPct": 83,
-        "sparkline": [
-          42,
-          49,
-          57,
-          64,
-          71,
-          79,
-          86
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Largo at the Coronet",
-          "url": "https://wl.seetickets.us/event/judd-apatow-and-friends-a-benefit/714657?afflky=LargoAtTheCoronet",
-          "kind": "primary"
-        },
-        {
-          "name": "Largo at the Coronet (IG)",
-          "handle": "@largolosangeles",
-          "url": "https://www.instagram.com/largolosangeles/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@largolosangeles",
-        "url": "https://www.instagram.com/largolosangeles/",
-        "label": "Largo at the Coronet (IG)"
-      }
-    },
-    {
       "id": "lodgeroom-35638",
       "slug": "lodgeroom-robyn-hitchcock-sings-syd-barrett",
       "title": "Robyn Hitchcock Sings Syd Barrett",
@@ -1644,71 +1322,6 @@
       }
     },
     {
-      "id": "largo-pete-holmes-living-at-largo-16",
-      "slug": "largo-pete-holmes-living-at-largo",
-      "title": "Pete Holmes: Living At Largo @ Largo",
-      "summary": "Live comedy & variety show at Largo at the Coronet — LA's legendary no-phones room known for unannounced drop-ins. Doors 7 PM, show 8 PM.",
-      "curatedNote": "No-phones room; arrive by 7:15 PM for seat assignment at the box office.",
-      "category": "comedy",
-      "venueName": "Largo at the Coronet",
-      "address": "366 N La Cienega Blvd, Los Angeles, CA 90048",
-      "neighborhood": "hollywood",
-      "subNeighborhood": "West Hollywood",
-      "lat": 34.0764,
-      "lng": -118.3766,
-      "startIso": "2027-01-06T20:00:00-08:00",
-      "priceLabel": "$35–$45",
-      "ageOrFormat": "18+ · No Phones",
-      "lineup": [
-        "Pete Holmes: Living At Largo",
-        "Largo at the Coronet"
-      ],
-      "source": "Largo at the Coronet",
-      "parentUrl": "https://wl.seetickets.us/event/pete-holmes-living-at-largo/712571?afflky=LargoAtTheCoronet",
-      "flyerUrl": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiZTY4M2Y1MDgtMWIzNy00YWUwLTllNWQtMmViYjgyMTczMGJkIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
-      "tags": [
-        "Largo",
-        "Comedy & Variety",
-        "West Hollywood"
-      ],
-      "hype": {
-        "score": 86,
-        "tier": "high",
-        "rsvpCount": 310,
-        "velocityLabel": "+26/hr",
-        "sourceMentions": 2,
-        "capacityPct": 83,
-        "sparkline": [
-          42,
-          49,
-          57,
-          64,
-          71,
-          79,
-          86
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Largo at the Coronet",
-          "url": "https://wl.seetickets.us/event/pete-holmes-living-at-largo/712571?afflky=LargoAtTheCoronet",
-          "kind": "primary"
-        },
-        {
-          "name": "Largo at the Coronet (IG)",
-          "handle": "@largolosangeles",
-          "url": "https://www.instagram.com/largolosangeles/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@largolosangeles",
-        "url": "https://www.instagram.com/largolosangeles/",
-        "label": "Largo at the Coronet (IG)"
-      }
-    },
-    {
       "id": "founder-evt-PK1Xk0UArxlzQB6",
       "slug": "founder-la-tech-2027-kickoff",
       "title": "LA Tech 2027 Kickoff",
@@ -1739,7 +1352,7 @@
       "hype": {
         "score": 86,
         "tier": "high",
-        "rsvpCount": 196,
+        "rsvpCount": 201,
         "velocityLabel": "+17/hr",
         "sourceMentions": 4,
         "capacityPct": 81,
@@ -1846,136 +1459,6 @@
         "handle": "@teragramballroom",
         "url": "https://www.instagram.com/teragramballroom/",
         "label": "Teragram Ballroom (IG)"
-      }
-    },
-    {
-      "id": "largo-vanessa-bayer-and-jonah-bayer-ho-18",
-      "slug": "largo-vanessa-bayer-and-jonah-bayer-how-did-",
-      "title": "Vanessa Bayer and Jonah Bayer: How Did We Get Weird? Live! @ Largo",
-      "summary": "Live comedy & variety show at Largo at the Coronet — LA's legendary no-phones room known for unannounced drop-ins. Doors 7 PM, show 8 PM.",
-      "curatedNote": "No-phones room; arrive by 7:15 PM for seat assignment at the box office.",
-      "category": "comedy",
-      "venueName": "Largo at the Coronet",
-      "address": "366 N La Cienega Blvd, Los Angeles, CA 90048",
-      "neighborhood": "hollywood",
-      "subNeighborhood": "West Hollywood",
-      "lat": 34.0764,
-      "lng": -118.3766,
-      "startIso": "2027-01-08T20:00:00-08:00",
-      "priceLabel": "$35–$45",
-      "ageOrFormat": "18+ · No Phones",
-      "lineup": [
-        "Vanessa Bayer and Jonah Bayer: How Did We Get Weird? Live!",
-        "Largo at the Coronet"
-      ],
-      "source": "Largo at the Coronet",
-      "parentUrl": "https://wl.seetickets.us/event/vanessa-bayer-and-jonah-bayer-how-did-we-get-weird-live/714910?afflky=LargoAtTheCoronet",
-      "flyerUrl": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiMjFkMzdkNjMtNDU2NS00NjlkLTg2MDktYTFlNzliMTI1YjZiIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
-      "tags": [
-        "Largo",
-        "Comedy & Variety",
-        "West Hollywood"
-      ],
-      "hype": {
-        "score": 86,
-        "tier": "high",
-        "rsvpCount": 310,
-        "velocityLabel": "+26/hr",
-        "sourceMentions": 2,
-        "capacityPct": 83,
-        "sparkline": [
-          42,
-          49,
-          57,
-          64,
-          71,
-          79,
-          86
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Largo at the Coronet",
-          "url": "https://wl.seetickets.us/event/vanessa-bayer-and-jonah-bayer-how-did-we-get-weird-live/714910?afflky=LargoAtTheCoronet",
-          "kind": "primary"
-        },
-        {
-          "name": "Largo at the Coronet (IG)",
-          "handle": "@largolosangeles",
-          "url": "https://www.instagram.com/largolosangeles/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@largolosangeles",
-        "url": "https://www.instagram.com/largolosangeles/",
-        "label": "Largo at the Coronet (IG)"
-      }
-    },
-    {
-      "id": "largo-chris-fleming-and-friends-111",
-      "slug": "largo-chris-fleming-and-friends",
-      "title": "Chris Fleming and Friends @ Largo",
-      "summary": "Live comedy & variety show at Largo at the Coronet — LA's legendary no-phones room known for unannounced drop-ins. Doors 7 PM, show 8 PM.",
-      "curatedNote": "No-phones room; arrive by 7:15 PM for seat assignment at the box office.",
-      "category": "comedy",
-      "venueName": "Largo at the Coronet",
-      "address": "366 N La Cienega Blvd, Los Angeles, CA 90048",
-      "neighborhood": "hollywood",
-      "subNeighborhood": "West Hollywood",
-      "lat": 34.0764,
-      "lng": -118.3766,
-      "startIso": "2027-01-11T20:00:00-08:00",
-      "priceLabel": "$35–$45",
-      "ageOrFormat": "18+ · No Phones",
-      "lineup": [
-        "Chris Fleming and Friends",
-        "Largo at the Coronet"
-      ],
-      "source": "Largo at the Coronet",
-      "parentUrl": "https://wl.seetickets.us/event/chris-fleming-and-friends/711567?afflky=LargoAtTheCoronet",
-      "flyerUrl": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiYTE1MGFiMmMtNGY5Ni00MzI2LWFkZDUtYzM4NDNjZDgxMDA5IiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
-      "tags": [
-        "Largo",
-        "Comedy & Variety",
-        "West Hollywood"
-      ],
-      "hype": {
-        "score": 86,
-        "tier": "high",
-        "rsvpCount": 310,
-        "velocityLabel": "+26/hr",
-        "sourceMentions": 2,
-        "capacityPct": 83,
-        "sparkline": [
-          42,
-          49,
-          57,
-          64,
-          71,
-          79,
-          86
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Largo at the Coronet",
-          "url": "https://wl.seetickets.us/event/chris-fleming-and-friends/711567?afflky=LargoAtTheCoronet",
-          "kind": "primary"
-        },
-        {
-          "name": "Largo at the Coronet (IG)",
-          "handle": "@largolosangeles",
-          "url": "https://www.instagram.com/largolosangeles/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@largolosangeles",
-        "url": "https://www.instagram.com/largolosangeles/",
-        "label": "Largo at the Coronet (IG)"
       }
     },
     {
@@ -2491,7 +1974,7 @@
       "hype": {
         "score": 84,
         "tier": "high",
-        "rsvpCount": 185,
+        "rsvpCount": 190,
         "velocityLabel": "+16/hr",
         "sourceMentions": 2,
         "capacityPct": 81,
@@ -2991,6 +2474,71 @@
       }
     },
     {
+      "id": "dynasty-reality-check-1220-19",
+      "slug": "dynasty-reality-check",
+      "title": "REALITY CHECK",
+      "summary": "Live alt-comedy & variety at Dynasty Typewriter at the historic Hayworth Theatre in Westlake. Doors 6:00 pm, Show 7:00 pm.",
+      "curatedNote": "Historic Hayworth Theatre · 18+ alt-comedy room with vintage theater seating & concessions.",
+      "category": "comedy",
+      "venueName": "Dynasty Typewriter",
+      "address": "2511 Wilshire Blvd, Westlake",
+      "neighborhood": "midcity",
+      "subNeighborhood": "Westlake",
+      "lat": 34.0604,
+      "lng": -118.2801,
+      "startIso": "2026-12-20T19:00:00-08:00",
+      "priceLabel": "$20–$30 · Dynasty",
+      "ageOrFormat": "18+ · Alt-Comedy",
+      "lineup": [
+        "REALITY CHECK",
+        "Dynasty Typewriter"
+      ],
+      "source": "Dynasty Typewriter",
+      "parentUrl": "https://calendar.dynastytypewriter.com/shows/reality-check-20-dec",
+      "flyerUrl": "https://cdn.prod.website-files.com/69f4d33aacf51396ee9e3cf8/6b0de450867dab71560af486_RCLAsquare2.jpeg",
+      "tags": [
+        "Dynasty Typewriter",
+        "Alt-Comedy",
+        "Westlake"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 210,
+        "velocityLabel": "+18/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Dynasty Typewriter",
+          "url": "https://calendar.dynastytypewriter.com/shows/reality-check-20-dec",
+          "kind": "primary"
+        },
+        {
+          "name": "Dynasty Typewriter (IG)",
+          "handle": "@dynastytypewriter",
+          "url": "https://www.instagram.com/dynastytypewriter/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@dynastytypewriter",
+        "url": "https://www.instagram.com/dynastytypewriter/",
+        "label": "Dynasty Typewriter (IG)"
+      }
+    },
+    {
       "id": "camberw-atelier-holiday-pop-up-6f1db089",
       "slug": "camber-atelier-holiday-pop-up",
       "title": "Atelier Holiday Pop-Up",
@@ -3267,71 +2815,6 @@
       }
     },
     {
-      "id": "dynasty-reality-check-1220-19",
-      "slug": "dynasty-reality-check",
-      "title": "REALITY CHECK",
-      "summary": "Live alt-comedy & variety at Dynasty Typewriter at the historic Hayworth Theatre in Westlake. Doors 6:00 pm, Show 7:00 pm.",
-      "curatedNote": "Historic Hayworth Theatre · 18+ alt-comedy room with vintage theater seating & concessions.",
-      "category": "comedy",
-      "venueName": "Dynasty Typewriter",
-      "address": "2511 Wilshire Blvd, Westlake",
-      "neighborhood": "midcity",
-      "subNeighborhood": "Westlake",
-      "lat": 34.0604,
-      "lng": -118.2801,
-      "startIso": "2026-12-20T19:00:00-08:00",
-      "priceLabel": "$20–$30 · Dynasty",
-      "ageOrFormat": "18+ · Alt-Comedy",
-      "lineup": [
-        "REALITY CHECK",
-        "Dynasty Typewriter"
-      ],
-      "source": "Dynasty Typewriter",
-      "parentUrl": "https://calendar.dynastytypewriter.com/shows/reality-check-20-dec",
-      "flyerUrl": "https://cdn.prod.website-files.com/69f4d33aacf51396ee9e3cf8/6b0de450867dab71560af486_RCLAsquare2.jpeg",
-      "tags": [
-        "Dynasty Typewriter",
-        "Alt-Comedy",
-        "Westlake"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 210,
-        "velocityLabel": "+18/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Dynasty Typewriter",
-          "url": "https://calendar.dynastytypewriter.com/shows/reality-check-20-dec",
-          "kind": "primary"
-        },
-        {
-          "name": "Dynasty Typewriter (IG)",
-          "handle": "@dynastytypewriter",
-          "url": "https://www.instagram.com/dynastytypewriter/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@dynastytypewriter",
-        "url": "https://www.instagram.com/dynastytypewriter/",
-        "label": "Dynasty Typewriter (IG)"
-      }
-    },
-    {
       "id": "elysian-blair-socci-and-friends-1220",
       "slug": "elysian-blair-socci-and-friends",
       "title": "BLAIR SOCCI AND FRIENDS",
@@ -3397,71 +2880,6 @@
       }
     },
     {
-      "id": "largo-a-history-worth-repeating-songs--1220",
-      "slug": "largo-a-history-worth-repeating-songs-and-st",
-      "title": "A History Worth Repeating - Songs and Stories from Lucius @ Largo",
-      "summary": "Live comedy & variety show at Largo at the Coronet — LA's legendary no-phones room known for unannounced drop-ins. Doors 7 PM, show 8 PM.",
-      "curatedNote": "No-phones room; arrive by 7:15 PM for seat assignment at the box office.",
-      "category": "live_music",
-      "venueName": "Largo at the Coronet",
-      "address": "366 N La Cienega Blvd, Los Angeles, CA 90048",
-      "neighborhood": "hollywood",
-      "subNeighborhood": "West Hollywood",
-      "lat": 34.0764,
-      "lng": -118.3766,
-      "startIso": "2026-12-20T20:00:00-08:00",
-      "priceLabel": "$35–$45",
-      "ageOrFormat": "18+ · No Phones",
-      "lineup": [
-        "A History Worth Repeating - Songs and Stories from Lucius",
-        "Largo at the Coronet"
-      ],
-      "source": "Largo at the Coronet",
-      "parentUrl": "https://wl.seetickets.us/event/a-history-worth-repeating-songs-and-stories-from-lucius/706015?afflky=LargoAtTheCoronet",
-      "flyerUrl": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiNjFmY2UzNmUtZTlkZC00OGMzLWI5NmItYmIyMWIwOTNkNWUxIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
-      "tags": [
-        "Largo",
-        "Live Music",
-        "West Hollywood"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 195,
-        "velocityLabel": "+17/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Largo at the Coronet",
-          "url": "https://wl.seetickets.us/event/a-history-worth-repeating-songs-and-stories-from-lucius/706015?afflky=LargoAtTheCoronet",
-          "kind": "primary"
-        },
-        {
-          "name": "Largo at the Coronet (IG)",
-          "handle": "@largolosangeles",
-          "url": "https://www.instagram.com/largolosangeles/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@largolosangeles",
-        "url": "https://www.instagram.com/largolosangeles/",
-        "label": "Largo at the Coronet (IG)"
-      }
-    },
-    {
       "id": "vidiots-batman-returns",
       "slug": "vidiots-batman-returns",
       "title": "Batman Returns — Vidiots",
@@ -3524,6 +2942,71 @@
         "handle": "@vidiots",
         "url": "https://www.instagram.com/vidiots/",
         "label": "Vidiots Eagle Rock (IG)"
+      }
+    },
+    {
+      "id": "dynasty-theater-idiot-1221-19",
+      "slug": "dynasty-theater-idiot",
+      "title": "THEATER IDIOT",
+      "summary": "Live alt-comedy & variety at Dynasty Typewriter at the historic Hayworth Theatre in Westlake. Doors 6:00 pm, Show 7:00 pm.",
+      "curatedNote": "Historic Hayworth Theatre · 18+ alt-comedy room with vintage theater seating & concessions.",
+      "category": "comedy",
+      "venueName": "Dynasty Typewriter",
+      "address": "2511 Wilshire Blvd, Westlake",
+      "neighborhood": "midcity",
+      "subNeighborhood": "Westlake",
+      "lat": 34.0604,
+      "lng": -118.2801,
+      "startIso": "2026-12-21T19:00:00-08:00",
+      "priceLabel": "$20–$30 · Dynasty",
+      "ageOrFormat": "18+ · Alt-Comedy",
+      "lineup": [
+        "THEATER IDIOT",
+        "Dynasty Typewriter"
+      ],
+      "source": "Dynasty Typewriter",
+      "parentUrl": "https://calendar.dynastytypewriter.com/shows/theater-idiot-21-dec",
+      "flyerUrl": "https://cdn.prod.website-files.com/69f4d33aacf51396ee9e3cf8/6b2035b01ea69a8587568a4f_12.21_TheaterIdiot_1x1.jpeg",
+      "tags": [
+        "Dynasty Typewriter",
+        "Alt-Comedy",
+        "Westlake"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 210,
+        "velocityLabel": "+18/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Dynasty Typewriter",
+          "url": "https://calendar.dynastytypewriter.com/shows/theater-idiot-21-dec",
+          "kind": "primary"
+        },
+        {
+          "name": "Dynasty Typewriter (IG)",
+          "handle": "@dynastytypewriter",
+          "url": "https://www.instagram.com/dynastytypewriter/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@dynastytypewriter",
+        "url": "https://www.instagram.com/dynastytypewriter/",
+        "label": "Dynasty Typewriter (IG)"
       }
     },
     {
@@ -3731,71 +3214,6 @@
         "handle": "@camberplaces",
         "url": "https://www.instagram.com/camberplaces/",
         "label": "Camber Places (IG)"
-      }
-    },
-    {
-      "id": "dynasty-theater-idiot-1221-19",
-      "slug": "dynasty-theater-idiot",
-      "title": "THEATER IDIOT",
-      "summary": "Live alt-comedy & variety at Dynasty Typewriter at the historic Hayworth Theatre in Westlake. Doors 6:00 pm, Show 7:00 pm.",
-      "curatedNote": "Historic Hayworth Theatre · 18+ alt-comedy room with vintage theater seating & concessions.",
-      "category": "comedy",
-      "venueName": "Dynasty Typewriter",
-      "address": "2511 Wilshire Blvd, Westlake",
-      "neighborhood": "midcity",
-      "subNeighborhood": "Westlake",
-      "lat": 34.0604,
-      "lng": -118.2801,
-      "startIso": "2026-12-21T19:00:00-08:00",
-      "priceLabel": "$20–$30 · Dynasty",
-      "ageOrFormat": "18+ · Alt-Comedy",
-      "lineup": [
-        "THEATER IDIOT",
-        "Dynasty Typewriter"
-      ],
-      "source": "Dynasty Typewriter",
-      "parentUrl": "https://calendar.dynastytypewriter.com/shows/theater-idiot-21-dec",
-      "flyerUrl": "https://cdn.prod.website-files.com/69f4d33aacf51396ee9e3cf8/6b2035b01ea69a8587568a4f_12.21_TheaterIdiot_1x1.jpeg",
-      "tags": [
-        "Dynasty Typewriter",
-        "Alt-Comedy",
-        "Westlake"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 210,
-        "velocityLabel": "+18/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Dynasty Typewriter",
-          "url": "https://calendar.dynastytypewriter.com/shows/theater-idiot-21-dec",
-          "kind": "primary"
-        },
-        {
-          "name": "Dynasty Typewriter (IG)",
-          "handle": "@dynastytypewriter",
-          "url": "https://www.instagram.com/dynastytypewriter/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@dynastytypewriter",
-        "url": "https://www.instagram.com/dynastytypewriter/",
-        "label": "Dynasty Typewriter (IG)"
       }
     },
     {
@@ -4186,71 +3604,6 @@
         "handle": "@thevenicewest",
         "url": "https://www.instagram.com/thevenicewest/",
         "label": "The Venice West (IG)"
-      }
-    },
-    {
-      "id": "largo-for-the-love-of-glen-1222",
-      "slug": "largo-for-the-love-of-glen",
-      "title": "\"For the love of Glen\" @ Largo",
-      "summary": "Live comedy & variety show at Largo at the Coronet — LA's legendary no-phones room known for unannounced drop-ins. Doors 7 PM, show 8 PM.",
-      "curatedNote": "No-phones room; arrive by 7:15 PM for seat assignment at the box office.",
-      "category": "comedy",
-      "venueName": "Largo at the Coronet",
-      "address": "366 N La Cienega Blvd, Los Angeles, CA 90048",
-      "neighborhood": "hollywood",
-      "subNeighborhood": "West Hollywood",
-      "lat": 34.0764,
-      "lng": -118.3766,
-      "startIso": "2026-12-22T20:00:00-08:00",
-      "priceLabel": "$35–$45",
-      "ageOrFormat": "18+ · No Phones",
-      "lineup": [
-        "\"For the love of Glen\"",
-        "Largo at the Coronet"
-      ],
-      "source": "Largo at the Coronet",
-      "parentUrl": "https://wl.seetickets.us/event/for-the-love-of-glen/713502?afflky=LargoAtTheCoronet",
-      "flyerUrl": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiZjBiZjNjN2MtNzk5Yi00MWM3LWFiMTQtOTAwMTVjNTY4NWQwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
-      "tags": [
-        "Largo",
-        "Comedy & Variety",
-        "West Hollywood"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 195,
-        "velocityLabel": "+17/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Largo at the Coronet",
-          "url": "https://wl.seetickets.us/event/for-the-love-of-glen/713502?afflky=LargoAtTheCoronet",
-          "kind": "primary"
-        },
-        {
-          "name": "Largo at the Coronet (IG)",
-          "handle": "@largolosangeles",
-          "url": "https://www.instagram.com/largolosangeles/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@largolosangeles",
-        "url": "https://www.instagram.com/largolosangeles/",
-        "label": "Largo at the Coronet (IG)"
       }
     },
     {
@@ -5238,7 +4591,7 @@
       "id": "ra-2581239",
       "slug": "ra-polo-pan-new-year-s-eve-2581239",
       "title": "Polo & Pan New Year's Eve",
-      "summary": "Resident Advisor LA listing featuring Polo & Pan at East End Studios - Mission Campus (DTLA). 177 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring Polo & Pan at East End Studios - Mission Campus (DTLA). 181 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "East End Studios - Mission Campus",
       "address": "2233 Jesse St, Los Angeles, CA 90023",
@@ -5264,7 +4617,7 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 177,
+        "rsvpCount": 181,
         "velocityLabel": "+15/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
@@ -5302,7 +4655,7 @@
       "id": "ra-2611233",
       "slug": "ra-closer-x-tyf-present-moondance-nye-with-facu-baez-2611233",
       "title": "CLOSER x TYF present MOONDANCE (NYE) with Facu Baez",
-      "summary": "Resident Advisor LA listing featuring DANNY G LUVS U at Closer Private Warehouse (DTLA). 156 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring DANNY G LUVS U at Closer Private Warehouse (DTLA). 158 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "Closer Private Warehouse",
       "address": "Olive Street, 90013",
@@ -5328,7 +4681,7 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 156,
+        "rsvpCount": 158,
         "velocityLabel": "+13/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
@@ -5753,136 +5106,6 @@
       }
     },
     {
-      "id": "largo-water-tower-with-john-c-reilly-112",
-      "slug": "largo-water-tower-with-john-c-reilly",
-      "title": "Water Tower with John C. Reilly @ Largo",
-      "summary": "Live comedy & variety show at Largo at the Coronet — LA's legendary no-phones room known for unannounced drop-ins. Doors 7 PM, show 8 PM.",
-      "curatedNote": "No-phones room; arrive by 7:15 PM for seat assignment at the box office.",
-      "category": "live_music",
-      "venueName": "Largo at the Coronet",
-      "address": "366 N La Cienega Blvd, Los Angeles, CA 90048",
-      "neighborhood": "hollywood",
-      "subNeighborhood": "West Hollywood",
-      "lat": 34.0764,
-      "lng": -118.3766,
-      "startIso": "2027-01-12T20:00:00-08:00",
-      "priceLabel": "$35–$45",
-      "ageOrFormat": "18+ · No Phones",
-      "lineup": [
-        "Water Tower with John C. Reilly",
-        "Largo at the Coronet"
-      ],
-      "source": "Largo at the Coronet",
-      "parentUrl": "https://wl.seetickets.us/event/water-tower-with-john-c-reilly/715019?afflky=LargoAtTheCoronet",
-      "flyerUrl": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiNzNhMjFlZjYtMGNlNi00Y2ExLWJlNDQtOWQwMDk4NDM0YmEwIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
-      "tags": [
-        "Largo",
-        "Live Music",
-        "West Hollywood"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 195,
-        "velocityLabel": "+17/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Largo at the Coronet",
-          "url": "https://wl.seetickets.us/event/water-tower-with-john-c-reilly/715019?afflky=LargoAtTheCoronet",
-          "kind": "primary"
-        },
-        {
-          "name": "Largo at the Coronet (IG)",
-          "handle": "@largolosangeles",
-          "url": "https://www.instagram.com/largolosangeles/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@largolosangeles",
-        "url": "https://www.instagram.com/largolosangeles/",
-        "label": "Largo at the Coronet (IG)"
-      }
-    },
-    {
-      "id": "largo-linda-perry-rescheduled-from-12--113",
-      "slug": "largo-linda-perry-rescheduled-from-12-1-to-1",
-      "title": "LINDA PERRY (Rescheduled from 12/1 to 1/13) @ Largo",
-      "summary": "Live comedy & variety show at Largo at the Coronet — LA's legendary no-phones room known for unannounced drop-ins. Doors 7 PM, show 8 PM.",
-      "curatedNote": "No-phones room; arrive by 7:15 PM for seat assignment at the box office.",
-      "category": "live_music",
-      "venueName": "Largo at the Coronet",
-      "address": "366 N La Cienega Blvd, Los Angeles, CA 90048",
-      "neighborhood": "hollywood",
-      "subNeighborhood": "West Hollywood",
-      "lat": 34.0764,
-      "lng": -118.3766,
-      "startIso": "2027-01-13T20:00:00-08:00",
-      "priceLabel": "$35–$45",
-      "ageOrFormat": "18+ · No Phones",
-      "lineup": [
-        "LINDA PERRY (Rescheduled from 12/1 to 1/13)",
-        "Largo at the Coronet"
-      ],
-      "source": "Largo at the Coronet",
-      "parentUrl": "https://wl.seetickets.us/event/linda-perry-rescheduled-from-121-to-113/708947?afflky=LargoAtTheCoronet",
-      "flyerUrl": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiMzdkZmJhNWEtZmEwNS00Y2Q2LWFhMWMtNTdhMzE2NzRmODA5IiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
-      "tags": [
-        "Largo",
-        "Live Music",
-        "West Hollywood"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 195,
-        "velocityLabel": "+17/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Largo at the Coronet",
-          "url": "https://wl.seetickets.us/event/linda-perry-rescheduled-from-121-to-113/708947?afflky=LargoAtTheCoronet",
-          "kind": "primary"
-        },
-        {
-          "name": "Largo at the Coronet (IG)",
-          "handle": "@largolosangeles",
-          "url": "https://www.instagram.com/largolosangeles/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@largolosangeles",
-        "url": "https://www.instagram.com/largolosangeles/",
-        "label": "Largo at the Coronet (IG)"
-      }
-    },
-    {
       "id": "bellwether-koo-koo-116",
       "slug": "bellwether-koo-koo",
       "title": "Koo Koo",
@@ -5944,71 +5167,6 @@
         "handle": "@thebellwetherla",
         "url": "https://www.instagram.com/thebellwetherla/",
         "label": "The Bellwether (IG)"
-      }
-    },
-    {
-      "id": "largo-dinosaur-improv-w-paul-scheer-116",
-      "slug": "largo-dinosaur-improv-w-paul-scheer",
-      "title": "Dinosaur Improv w/ Paul Scheer @ Largo",
-      "summary": "Live comedy & variety show at Largo at the Coronet — LA's legendary no-phones room known for unannounced drop-ins. Doors 7 PM, show 8 PM.",
-      "curatedNote": "No-phones room; arrive by 7:15 PM for seat assignment at the box office.",
-      "category": "comedy",
-      "venueName": "Largo at the Coronet",
-      "address": "366 N La Cienega Blvd, Los Angeles, CA 90048",
-      "neighborhood": "hollywood",
-      "subNeighborhood": "West Hollywood",
-      "lat": 34.0764,
-      "lng": -118.3766,
-      "startIso": "2027-01-16T20:00:00-08:00",
-      "priceLabel": "$35–$45",
-      "ageOrFormat": "18+ · No Phones",
-      "lineup": [
-        "Dinosaur Improv w/ Paul Scheer",
-        "Largo at the Coronet"
-      ],
-      "source": "Largo at the Coronet",
-      "parentUrl": "https://wl.seetickets.us/event/dinosaur-improv-w-paul-scheer/711526?afflky=LargoAtTheCoronet",
-      "flyerUrl": "https://prod-images.seetickets.us/eyJidWNrZXQiOiJwcm9kLXNpaC5zZWV0aWNrZXRzdXNhLnVzIiwia2V5IjoiODA3YWY3YmMtNjMwNy00NGNmLWIyM2YtMTVmMTI2YTdiN2Y2IiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjozNjUsImhlaWdodCI6MzY1fX19",
-      "tags": [
-        "Largo",
-        "Comedy & Variety",
-        "West Hollywood"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 195,
-        "velocityLabel": "+17/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Largo at the Coronet",
-          "url": "https://wl.seetickets.us/event/dinosaur-improv-w-paul-scheer/711526?afflky=LargoAtTheCoronet",
-          "kind": "primary"
-        },
-        {
-          "name": "Largo at the Coronet (IG)",
-          "handle": "@largolosangeles",
-          "url": "https://www.instagram.com/largolosangeles/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@largolosangeles",
-        "url": "https://www.instagram.com/largolosangeles/",
-        "label": "Largo at the Coronet (IG)"
       }
     },
     {
@@ -6368,8 +5526,8 @@
       "hype": {
         "score": 78,
         "tier": "high",
-        "rsvpCount": 96,
-        "velocityLabel": "+8/hr",
+        "rsvpCount": 100,
+        "velocityLabel": "+9/hr",
         "sourceMentions": 2,
         "capacityPct": 75,
         "sparkline": [
@@ -6434,7 +5592,7 @@
       "hype": {
         "score": 78,
         "tier": "high",
-        "rsvpCount": 140,
+        "rsvpCount": 141,
         "velocityLabel": "+12/hr",
         "sourceMentions": 2,
         "capacityPct": 75,
@@ -6615,59 +5773,6 @@
       }
     },
     {
-      "id": "luma-evt-CYYqvf92YHKokBp",
-      "slug": "luma-holiday-loving-2026-a-free-winter-wonderland-resource-fa",
-      "title": "Holiday Loving 2026: A Free Winter Wonderland Resource Fair",
-      "summary": "Live Luma Los Angeles event at Alondra Park North Parking Lot (Mid-City).",
-      "curatedNote": "Hosted by Community Loving on Luma LA.",
-      "category": "party_social",
-      "venueName": "Alondra Park North Parking Lot",
-      "address": "Alondra Park North Parking Lot, Lawndale, CA 90260, USA",
-      "neighborhood": "midcity",
-      "subNeighborhood": "Mid-City",
-      "lat": 33.88686,
-      "lng": -118.33551,
-      "startIso": "2026-12-20T21:00:00.000Z",
-      "endIso": "2026-12-21T00:00:00.000Z",
-      "priceLabel": "Free w/ RSVP",
-      "ageOrFormat": "RSVP Only",
-      "lineup": [
-        "Community Loving"
-      ],
-      "source": "Luma",
-      "parentUrl": "https://lu.ma/cpmc1r4u",
-      "flyerUrl": "https://images.lumacdn.com/uploads/h8/29d51dbf-4a31-4aef-b5e7-942f8a67e49b.png",
-      "tags": [
-        "Luma Live",
-        "Mid-City"
-      ],
-      "hype": {
-        "score": 75,
-        "tier": "high",
-        "rsvpCount": 85,
-        "velocityLabel": "+8/hr",
-        "sourceMentions": 2,
-        "capacityPct": 72,
-        "sparkline": [
-          31,
-          38,
-          46,
-          53,
-          60,
-          68,
-          75
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Luma",
-          "url": "https://lu.ma/cpmc1r4u",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
       "id": "curate-34484",
       "slug": "curate-family-day-gifts-of-the-dark-weaving-t-34484",
       "title": "Family Day: Gifts of the Dark: Weaving the Cosmos",
@@ -6792,71 +5897,6 @@
       ]
     },
     {
-      "id": "ra-2597316",
-      "slug": "ra-sunday-sessions-la-vinyl-only-2597316",
-      "title": "Sunday Sessions LA (Vinyl Only)",
-      "summary": "Resident Advisor LA listing featuring Franky A, Drey Lubin at Apotheke (Chinatown). 147 people tracking this event on RA.",
-      "category": "warehouse",
-      "venueName": "Apotheke",
-      "address": "1746 N Spring St, Chinatown",
-      "neighborhood": "dtla",
-      "subNeighborhood": "Chinatown",
-      "lat": 34.0684,
-      "lng": -118.2328,
-      "startIso": "2026-12-20T18:00:00-08:00",
-      "endIso": "2026-12-21T00:00:00-08:00",
-      "priceLabel": "$0–$35",
-      "ageOrFormat": "21+",
-      "lineup": [
-        "Franky A",
-        "Drey Lubin"
-      ],
-      "source": "Resident Advisor",
-      "parentUrl": "https://ra.co/events/2597316",
-      "flyerUrl": "https://images.ra.co/fdbe749dc2788d427ed12361c7d095d855cf0f5a.jpg",
-      "tags": [
-        "RA Live",
-        "Chinatown",
-        "Franky A"
-      ],
-      "hype": {
-        "score": 75,
-        "tier": "high",
-        "rsvpCount": 147,
-        "velocityLabel": "+12/hr",
-        "sourceMentions": 2,
-        "capacityPct": 72,
-        "sparkline": [
-          31,
-          38,
-          46,
-          53,
-          60,
-          68,
-          75
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Resident Advisor",
-          "url": "https://ra.co/events/2597316",
-          "kind": "primary"
-        },
-        {
-          "name": "Resident Advisor (IG)",
-          "handle": "@resident_advisor",
-          "url": "https://www.instagram.com/resident_advisor/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@resident_advisor",
-        "url": "https://www.instagram.com/resident_advisor/",
-        "label": "Resident Advisor (IG)"
-      }
-    },
-    {
       "id": "luma-evt-Sm7sBZD4RxB5F5B",
       "slug": "luma-adherence-studio-x-soho-house-post-holiday-run-club",
       "title": "Adherence Studio x Soho House: Post-Holiday Run Club",
@@ -6871,7 +5911,7 @@
       "lng": -118.22963,
       "startIso": "2026-12-26T17:00:00.000Z",
       "endIso": "2026-12-26T20:00:00.000Z",
-      "priceLabel": "Free (Approval) (8 left)",
+      "priceLabel": "Free (Approval) (7 left)",
       "ageOrFormat": "RSVP Only",
       "lineup": [
         "Clinton Suh"
@@ -6963,6 +6003,59 @@
       ]
     },
     {
+      "id": "luma-evt-HqB0iAvJNH09RC4",
+      "slug": "luma-new-years-eve-third-eye-lover-ft-shaded",
+      "title": "New Years Eve - Third Eye Lover ft. SHADED",
+      "summary": "Live Luma Los Angeles event at 12407 Matteson Ave (Westside).",
+      "curatedNote": "Hosted by ThirdEye Lover on Luma LA.",
+      "category": "party_social",
+      "venueName": "12407 Matteson Ave",
+      "address": "12407 Matteson Ave, Los Angeles, CA 90066, USA",
+      "neighborhood": "westside",
+      "subNeighborhood": "Westside",
+      "lat": 34.00204,
+      "lng": -118.43294,
+      "startIso": "2027-01-01T04:00:00.000Z",
+      "endIso": "2027-01-01T10:30:00.000Z",
+      "priceLabel": "$35",
+      "ageOrFormat": "Ticketed",
+      "lineup": [
+        "ThirdEye Lover"
+      ],
+      "source": "Luma",
+      "parentUrl": "https://lu.ma/c963t9e5",
+      "flyerUrl": "https://images.lumacdn.com/uploads/sg/7cfa1c30-ce3b-446d-8cd1-5d08bcd1160e.png",
+      "tags": [
+        "Luma Live",
+        "Westside"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 85,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma",
+          "url": "https://lu.ma/c963t9e5",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
       "id": "luma-evt-zPWC0IHIhTP47JY",
       "slug": "luma-nye-venetian-masquerade",
       "title": "nye venetian masquerade",
@@ -7020,7 +6113,7 @@
       "id": "ra-2589101",
       "slug": "ra-dixon-maceo-plex-mano-le-tough-2589101",
       "title": "Dixon / Maceo Plex / Mano Le Tough",
-      "summary": "Resident Advisor LA listing featuring Dixon, Maceo Plex, Mano Le Tough at East End Studios - Mission Campus (DTLA). 82 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring Dixon, Maceo Plex, Mano Le Tough at East End Studios - Mission Campus (DTLA). 88 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "East End Studios - Mission Campus",
       "address": "2233 Jesse St, Los Angeles, CA 90023",
@@ -7048,7 +6141,7 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 82,
+        "rsvpCount": 88,
         "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
@@ -7397,6 +6490,59 @@
         {
           "name": "Luma",
           "url": "https://lu.ma/fu384hpl",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "luma-evt-1xoY4Q269pXtMoi",
+      "slug": "luma-in-your-dreams-vision-boards-pizza-pajama-party",
+      "title": "In Your Dreams: Vision Boards, Pizza + Pajama Party",
+      "summary": "Live Luma Los Angeles event at Pasadena, CA (Pasadena).",
+      "curatedNote": "Hosted by Playdate Pasadena on Luma LA.",
+      "category": "food_drink",
+      "venueName": "Pasadena, CA",
+      "address": "Old Pasadena, CA",
+      "neighborhood": "nela",
+      "subNeighborhood": "Pasadena",
+      "lat": 34.14443974085771,
+      "lng": -118.14793484900007,
+      "startIso": "2027-01-16T03:00:00.000Z",
+      "endIso": "2027-01-16T05:00:00.000Z",
+      "priceLabel": "$45 (16 left)",
+      "ageOrFormat": "Ticketed",
+      "lineup": [
+        "Playdate Pasadena"
+      ],
+      "source": "Luma",
+      "parentUrl": "https://lu.ma/visionboards",
+      "flyerUrl": "https://images.lumacdn.com/uploads/2m/5d7a4bec-8be7-4d41-914b-5b773eb8010d.png",
+      "tags": [
+        "Luma Live",
+        "Pasadena"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 85,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma",
+          "url": "https://lu.ma/visionboards",
           "kind": "primary"
         }
       ]
@@ -8344,10 +7490,80 @@
       }
     },
     {
+      "id": "ra-2606372",
+      "slug": "ra-reflections-holiday-bounce-2606372",
+      "title": "Reflections: Holiday Bounce",
+      "summary": "House heads look no further—Glo Phase spins a jazzy, cerebral sound, Force Placement brings the electro, and Adult Hits puts down the dancefloor classics.",
+      "curatedNote": "Resident Advisor Editor Pick",
+      "category": "live_music",
+      "venueName": "The Airliner",
+      "address": "2419 N Broadway, Lincoln Heights",
+      "neighborhood": "nela",
+      "subNeighborhood": "Lincoln Heights",
+      "lat": 34.0736,
+      "lng": -118.2165,
+      "startIso": "2026-12-26T20:00:00-08:00",
+      "endIso": "2026-12-27T02:00:00-08:00",
+      "priceLabel": "Free",
+      "ageOrFormat": "21+",
+      "lineup": [
+        "Force Placement",
+        "Glo Phase",
+        "Adult Hits",
+        "LUPE (3)",
+        "Sir. Roscoe",
+        "DJ Shroomie"
+      ],
+      "source": "Resident Advisor",
+      "parentUrl": "https://ra.co/events/2606372",
+      "flyerUrl": "https://images.ra.co/ac6ca181723ec911ee2a85930808adff8da081c2.jpg",
+      "tags": [
+        "RA Live",
+        "Lincoln Heights",
+        "Force Placement"
+      ],
+      "hype": {
+        "score": 72,
+        "tier": "elevated",
+        "rsvpCount": 41,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 69,
+        "sparkline": [
+          28,
+          35,
+          43,
+          50,
+          57,
+          65,
+          72
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Resident Advisor",
+          "url": "https://ra.co/events/2606372",
+          "kind": "primary"
+        },
+        {
+          "name": "Sound Nightclub (IG)",
+          "handle": "@soundnightclub",
+          "url": "https://www.instagram.com/soundnightclub/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@soundnightclub",
+        "url": "https://www.instagram.com/soundnightclub/",
+        "label": "Sound Nightclub (IG)"
+      }
+    },
+    {
       "id": "ra-2596364",
       "slug": "ra-mistletopia-2596364",
       "title": "MISTLETOPIA",
-      "summary": "Resident Advisor LA listing featuring NAP (MX), Gay Felony, Erik Vehmeyer at TBA - DTLA (DTLA). 74 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring NAP (MX), Gay Felony, Erik Vehmeyer at TBA - DTLA (DTLA). 76 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "TBA - DTLA",
       "address": "DTLA, Los Angeles",
@@ -8375,7 +7591,7 @@
       "hype": {
         "score": 69,
         "tier": "elevated",
-        "rsvpCount": 74,
+        "rsvpCount": 76,
         "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 66,
@@ -8478,7 +7694,7 @@
       "id": "ra-2572945",
       "slug": "ra-setxsafra-new-years-open-2-close-ali-farahani-b2b-shan-n-2572945",
       "title": "SETxSafra New Years Open 2 Close: Ali Farahani b2b Shan Nash, Goldcap +B3",
-      "summary": "Resident Advisor LA listing featuring Ali Farahani, Shan Nash, Goldcap at TBA - DTLA (DTLA). 53 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring Ali Farahani, Shan Nash, Goldcap at TBA - DTLA (DTLA). 55 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "TBA - DTLA",
       "address": "DTLA, Los Angeles",
@@ -8506,7 +7722,7 @@
       "hype": {
         "score": 69,
         "tier": "elevated",
-        "rsvpCount": 53,
+        "rsvpCount": 55,
         "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 66,
@@ -8544,7 +7760,7 @@
       "id": "ra-2610259",
       "slug": "ra-voltique-new-year-2610259",
       "title": "VOLTIQUE: NEW YEAR",
-      "summary": "Resident Advisor LA listing featuring Sam Wolfe, BUCK/OFF, Nic Jericho at TBA - DTLA (DTLA). 46 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring Sam Wolfe, BUCK/OFF, Nic Jericho at TBA - DTLA (DTLA). 48 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "TBA - DTLA",
       "address": "DTLA, Los Angeles",
@@ -8572,7 +7788,7 @@
       "hype": {
         "score": 69,
         "tier": "elevated",
-        "rsvpCount": 46,
+        "rsvpCount": 48,
         "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 66,
@@ -8621,7 +7837,7 @@
       "lng": -118.26442,
       "startIso": "2027-01-04T00:00:00.000Z",
       "endIso": "2027-01-04T02:00:00.000Z",
-      "priceLabel": "Free (Approval)",
+      "priceLabel": "Free (Approval) (10 left)",
       "ageOrFormat": "RSVP Only",
       "lineup": [
         "KYLE FITZPATRICK"
@@ -8636,7 +7852,7 @@
       "hype": {
         "score": 69,
         "tier": "elevated",
-        "rsvpCount": 44,
+        "rsvpCount": 45,
         "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 66,
@@ -8711,76 +7927,6 @@
         {
           "name": "Resident Advisor",
           "url": "https://ra.co/events/2589876",
-          "kind": "primary"
-        },
-        {
-          "name": "Sound Nightclub (IG)",
-          "handle": "@soundnightclub",
-          "url": "https://www.instagram.com/soundnightclub/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@soundnightclub",
-        "url": "https://www.instagram.com/soundnightclub/",
-        "label": "Sound Nightclub (IG)"
-      }
-    },
-    {
-      "id": "ra-2606372",
-      "slug": "ra-reflections-holiday-bounce-2606372",
-      "title": "Reflections: Holiday Bounce",
-      "summary": "House heads look no further—Glo Phase spins a jazzy, cerebral sound, Force Placement brings the electro, and Adult Hits puts down the dancefloor classics.",
-      "curatedNote": "Resident Advisor Editor Pick",
-      "category": "live_music",
-      "venueName": "The Airliner",
-      "address": "2419 N Broadway, Lincoln Heights",
-      "neighborhood": "nela",
-      "subNeighborhood": "Lincoln Heights",
-      "lat": 34.0736,
-      "lng": -118.2165,
-      "startIso": "2026-12-26T20:00:00-08:00",
-      "endIso": "2026-12-27T02:00:00-08:00",
-      "priceLabel": "Free",
-      "ageOrFormat": "21+",
-      "lineup": [
-        "Force Placement",
-        "Glo Phase",
-        "Adult Hits",
-        "LUPE (3)",
-        "Sir. Roscoe",
-        "DJ Shroomie"
-      ],
-      "source": "Resident Advisor",
-      "parentUrl": "https://ra.co/events/2606372",
-      "flyerUrl": "https://images.ra.co/ac6ca181723ec911ee2a85930808adff8da081c2.jpg",
-      "tags": [
-        "RA Live",
-        "Lincoln Heights",
-        "Force Placement"
-      ],
-      "hype": {
-        "score": 66,
-        "tier": "elevated",
-        "rsvpCount": 40,
-        "velocityLabel": "+8/hr",
-        "sourceMentions": 2,
-        "capacityPct": 63,
-        "sparkline": [
-          22,
-          29,
-          37,
-          44,
-          51,
-          59,
-          66
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Resident Advisor",
-          "url": "https://ra.co/events/2606372",
           "kind": "primary"
         },
         {
@@ -8937,59 +8083,6 @@
       }
     },
     {
-      "id": "luma-evt-fdfjanwb7j20Z0P",
-      "slug": "luma-toni-s-nook-irl-the-bluest-eye-discussion-book-drive",
-      "title": "Toni’s Nook IRL: The Bluest Eye | Discussion & Book Drive",
-      "summary": "Live Luma Los Angeles event at Los Angeles, CA (Mid-City).",
-      "curatedNote": "Hosted by Iantha Richardson on Luma LA.",
-      "category": "party_social",
-      "venueName": "Los Angeles, CA",
-      "address": "Los Angeles, CA",
-      "neighborhood": "midcity",
-      "subNeighborhood": "Mid-City",
-      "lat": 34.00548,
-      "lng": -118.32916,
-      "startIso": "2026-12-20T20:00:00.000Z",
-      "endIso": "2026-12-20T21:30:00.000Z",
-      "priceLabel": "$5 (11 left)",
-      "ageOrFormat": "Ticketed",
-      "lineup": [
-        "Iantha Richardson"
-      ],
-      "source": "Luma",
-      "parentUrl": "https://lu.ma/l2p1dolf",
-      "flyerUrl": "https://images.lumacdn.com/uploads/nc/61a90635-fa6c-4e94-aa76-b163fc15d853.jpg",
-      "tags": [
-        "Luma Live",
-        "Mid-City"
-      ],
-      "hype": {
-        "score": 63,
-        "tier": "elevated",
-        "rsvpCount": 40,
-        "velocityLabel": "+8/hr",
-        "sourceMentions": 2,
-        "capacityPct": 60,
-        "sparkline": [
-          20,
-          27,
-          34,
-          42,
-          49,
-          56,
-          63
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Luma",
-          "url": "https://lu.ma/l2p1dolf",
-          "kind": "primary"
-        }
-      ]
-    },
-    {
       "id": "luma-evt-QGIsB5bQZjteQte",
       "slug": "luma-gaming-tech-and-education-an-edtech-social-happy-hour",
       "title": "Gaming, Tech, and Education: An Edtech Social Happy Hour",
@@ -9004,7 +8097,7 @@
       "lng": -118.26263,
       "startIso": "2026-12-22T02:00:00.000Z",
       "endIso": "2026-12-22T04:00:00.000Z",
-      "priceLabel": "Free w/ RSVP (23 left)",
+      "priceLabel": "Free w/ RSVP (22 left)",
       "ageOrFormat": "RSVP Only",
       "lineup": [
         "Renna Carver"
@@ -9038,6 +8131,526 @@
         {
           "name": "Luma",
           "url": "https://lu.ma/2ndauqcm",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "ra-2607260",
+      "slug": "ra-off-record-and-14th-door-present-ray-kash-nelin-white-xm-2607260",
+      "title": "Off Record and 14th Door present Ray Kash & Nelinæ (White Xmas Party)",
+      "summary": "Resident Advisor LA listing featuring Ray Kash at TBA - DTLA (DTLA). 26 people tracking this event on RA.",
+      "category": "warehouse",
+      "venueName": "TBA - DTLA",
+      "address": "DTLA, Los Angeles",
+      "neighborhood": "dtla",
+      "subNeighborhood": "DTLA",
+      "lat": 34.04248,
+      "lng": -118.23823,
+      "startIso": "2026-12-23T20:00:00-08:00",
+      "endIso": "2026-12-24T03:00:00-08:00",
+      "priceLabel": "$20",
+      "ageOrFormat": "21+",
+      "lineup": [
+        "Ray Kash"
+      ],
+      "source": "Resident Advisor",
+      "parentUrl": "https://ra.co/events/2607260",
+      "flyerUrl": "https://images.ra.co/d4280e97722d25495d3ec19a77b63aab8f462583.jpg",
+      "tags": [
+        "RA Live",
+        "DTLA",
+        "Ray Kash"
+      ],
+      "hype": {
+        "score": 63,
+        "tier": "elevated",
+        "rsvpCount": 40,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 60,
+        "sparkline": [
+          20,
+          27,
+          34,
+          42,
+          49,
+          56,
+          63
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Resident Advisor",
+          "url": "https://ra.co/events/2607260",
+          "kind": "primary"
+        },
+        {
+          "name": "Resident Advisor (IG)",
+          "handle": "@resident_advisor",
+          "url": "https://www.instagram.com/resident_advisor/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@resident_advisor",
+        "url": "https://www.instagram.com/resident_advisor/",
+        "label": "Resident Advisor (IG)"
+      }
+    },
+    {
+      "id": "luma-evt-RGJBHiU2DiiBJLS",
+      "slug": "luma-paper-lamp-workshop-x-20g-coffee",
+      "title": "Paper Lamp Workshop x 20g Coffee",
+      "summary": "Live Luma Los Angeles event at 20g Coffee (Mid-City).",
+      "curatedNote": "Hosted by Areum Days on Luma LA.",
+      "category": "food_drink",
+      "venueName": "20g Coffee",
+      "address": "20g Coffee, 3411 W 8th St, Los Angeles, CA 90005, USA",
+      "neighborhood": "midcity",
+      "subNeighborhood": "Mid-City",
+      "lat": 34.0579,
+      "lng": -118.30379,
+      "startIso": "2026-12-26T19:00:00.000Z",
+      "endIso": "2026-12-27T00:00:00.000Z",
+      "priceLabel": "$125 (4 left)",
+      "ageOrFormat": "Ticketed",
+      "lineup": [
+        "Areum Days"
+      ],
+      "source": "Luma",
+      "parentUrl": "https://lu.ma/ae1zh0b8",
+      "flyerUrl": "https://images.lumacdn.com/uploads/2u/c4a0fde7-4347-4d28-8a6b-3eb1f0706254.png",
+      "tags": [
+        "Luma Live",
+        "Mid-City"
+      ],
+      "hype": {
+        "score": 63,
+        "tier": "elevated",
+        "rsvpCount": 40,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 60,
+        "sparkline": [
+          20,
+          27,
+          34,
+          42,
+          49,
+          56,
+          63
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma",
+          "url": "https://lu.ma/ae1zh0b8",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "ra-2601778",
+      "slug": "ra-animal-nye-2601778",
+      "title": "ANIMAL NYE",
+      "summary": "Resident Advisor LA listing featuring Gay Felony, Pretty Gay Friendly at ANIMAL LA (DTLA). 39 people tracking this event on RA.",
+      "category": "warehouse",
+      "venueName": "ANIMAL LA",
+      "address": "428 S. Hewitt StLos Angeles, CA 90013",
+      "neighborhood": "dtla",
+      "subNeighborhood": "DTLA",
+      "lat": 34.03853,
+      "lng": -118.23377,
+      "startIso": "2026-12-31T16:00:00-08:00",
+      "endIso": "2027-01-01T02:00:00-08:00",
+      "priceLabel": "$15",
+      "ageOrFormat": "21+",
+      "lineup": [
+        "Gay Felony",
+        "Pretty Gay Friendly"
+      ],
+      "source": "Resident Advisor",
+      "parentUrl": "https://ra.co/events/2601778",
+      "flyerUrl": "https://images.ra.co/d6f5bc528ade7d4c94e8c7596f3bac96a9657142.jpg",
+      "tags": [
+        "RA Live",
+        "DTLA",
+        "Gay Felony"
+      ],
+      "hype": {
+        "score": 63,
+        "tier": "elevated",
+        "rsvpCount": 40,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 60,
+        "sparkline": [
+          20,
+          27,
+          34,
+          42,
+          49,
+          56,
+          63
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Resident Advisor",
+          "url": "https://ra.co/events/2601778",
+          "kind": "primary"
+        },
+        {
+          "name": "Resident Advisor (IG)",
+          "handle": "@resident_advisor",
+          "url": "https://www.instagram.com/resident_advisor/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@resident_advisor",
+        "url": "https://www.instagram.com/resident_advisor/",
+        "label": "Resident Advisor (IG)"
+      }
+    },
+    {
+      "id": "ra-2606727",
+      "slug": "ra-disco-decadance-nye-2606727",
+      "title": "Disco Decadance NYE",
+      "summary": "Resident Advisor LA listing featuring Moniquea, Dirtie Blonde at Apotheke (Chinatown). 25 people tracking this event on RA.",
+      "category": "warehouse",
+      "venueName": "Apotheke",
+      "address": "1746 N Spring St, Chinatown",
+      "neighborhood": "dtla",
+      "subNeighborhood": "Chinatown",
+      "lat": 34.0684,
+      "lng": -118.2328,
+      "startIso": "2026-12-31T19:00:00-08:00",
+      "endIso": "2027-01-01T01:00:00-08:00",
+      "priceLabel": "Ticketed (RA)",
+      "ageOrFormat": "21+",
+      "lineup": [
+        "Moniquea",
+        "Dirtie Blonde"
+      ],
+      "source": "Resident Advisor",
+      "parentUrl": "https://ra.co/events/2606727",
+      "flyerUrl": "https://images.ra.co/176cf4f3167cf5f7f5235d5b827a8f2e068afc2f.jpg",
+      "tags": [
+        "RA Live",
+        "Chinatown",
+        "Moniquea"
+      ],
+      "hype": {
+        "score": 63,
+        "tier": "elevated",
+        "rsvpCount": 40,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 60,
+        "sparkline": [
+          20,
+          27,
+          34,
+          42,
+          49,
+          56,
+          63
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Resident Advisor",
+          "url": "https://ra.co/events/2606727",
+          "kind": "primary"
+        },
+        {
+          "name": "Resident Advisor (IG)",
+          "handle": "@resident_advisor",
+          "url": "https://www.instagram.com/resident_advisor/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@resident_advisor",
+        "url": "https://www.instagram.com/resident_advisor/",
+        "label": "Resident Advisor (IG)"
+      }
+    },
+    {
+      "id": "ra-2551479",
+      "slug": "ra-yamashiro-nye-27-la-2551479",
+      "title": "Yamashiro NYE 27 LA",
+      "summary": "Upcoming Los Angeles club & nightlife event at Yamashiro Hollywood via Resident Advisor (16 interested).",
+      "category": "warehouse",
+      "venueName": "Yamashiro Hollywood",
+      "address": "1999 N Sycamore Ave, Los Angeles, CA 90068, USA",
+      "neighborhood": "hollywood",
+      "subNeighborhood": "Hollywood",
+      "lat": 34.09591,
+      "lng": -118.33104,
+      "startIso": "2026-12-31T21:00:00-08:00",
+      "endIso": "2027-01-01T02:00:00-08:00",
+      "priceLabel": "$99",
+      "ageOrFormat": "21+",
+      "lineup": [],
+      "source": "Resident Advisor",
+      "parentUrl": "https://ra.co/events/2551479",
+      "flyerUrl": "https://images.ra.co/e5a705f3b075d3e2a697393bc972e4067251ab29.png",
+      "tags": [
+        "RA Live",
+        "Hollywood"
+      ],
+      "hype": {
+        "score": 63,
+        "tier": "elevated",
+        "rsvpCount": 40,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 60,
+        "sparkline": [
+          20,
+          27,
+          34,
+          42,
+          49,
+          56,
+          63
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Resident Advisor",
+          "url": "https://ra.co/events/2551479",
+          "kind": "primary"
+        },
+        {
+          "name": "Resident Advisor (IG)",
+          "handle": "@resident_advisor",
+          "url": "https://www.instagram.com/resident_advisor/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@resident_advisor",
+        "url": "https://www.instagram.com/resident_advisor/",
+        "label": "Resident Advisor (IG)"
+      }
+    },
+    {
+      "id": "luma-evt-2s4UMOqH2ADERt1",
+      "slug": "luma-ktown-plant-swap-mahjong",
+      "title": "Ktown Plant Swap + Mahjong",
+      "summary": "Live Luma Los Angeles event at Immanuel Presbyterian Church (Mid-City).",
+      "curatedNote": "Hosted by Persimmon Season Social Club on Luma LA.",
+      "category": "party_social",
+      "venueName": "Immanuel Presbyterian Church",
+      "address": "Immanuel Presbyterian Church, 3300 Wilshire Blvd, Los Angeles, CA 90010, USA",
+      "neighborhood": "midcity",
+      "subNeighborhood": "Mid-City",
+      "lat": 34.06117,
+      "lng": -118.29432,
+      "startIso": "2027-01-02T21:00:00.000Z",
+      "endIso": "2027-01-02T23:00:00.000Z",
+      "priceLabel": "Free w/ RSVP",
+      "ageOrFormat": "RSVP Only",
+      "lineup": [
+        "Persimmon Season Social Club"
+      ],
+      "source": "Luma",
+      "parentUrl": "https://lu.ma/c0ozab8c",
+      "flyerUrl": "https://images.lumacdn.com/uploads/sv/0d4a51d6-34b8-4621-8604-167ef2d7197f.jpg",
+      "tags": [
+        "Luma Live",
+        "Mid-City"
+      ],
+      "hype": {
+        "score": 63,
+        "tier": "elevated",
+        "rsvpCount": 40,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 60,
+        "sparkline": [
+          20,
+          27,
+          34,
+          42,
+          49,
+          56,
+          63
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma",
+          "url": "https://lu.ma/c0ozab8c",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "luma-evt-0p0ghIetid0lsFN",
+      "slug": "luma-oil-painting-class-still-life",
+      "title": "Oil Painting Class - Still Life",
+      "summary": "Live Luma Los Angeles event at Burbank, California (Burbank).",
+      "curatedNote": "Hosted by Artskool Team on Luma LA.",
+      "category": "party_social",
+      "venueName": "Burbank, California",
+      "address": "Burbank, CA",
+      "neighborhood": "hollywood",
+      "subNeighborhood": "Burbank",
+      "lat": 34.16022245825342,
+      "lng": -118.31409303086362,
+      "startIso": "2027-01-03T18:00:00.000Z",
+      "endIso": "2027-01-03T21:00:00.000Z",
+      "priceLabel": "$75 (9 left)",
+      "ageOrFormat": "Ticketed",
+      "lineup": [
+        "Artskool Team"
+      ],
+      "source": "Luma",
+      "parentUrl": "https://lu.ma/fcu0oai3",
+      "flyerUrl": "https://images.lumacdn.com/uploads/4c/59752de4-06fe-4f9f-9c45-1a50ecf0eca5.jpg",
+      "tags": [
+        "Luma Live",
+        "Burbank"
+      ],
+      "hype": {
+        "score": 63,
+        "tier": "elevated",
+        "rsvpCount": 40,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 60,
+        "sparkline": [
+          20,
+          27,
+          34,
+          42,
+          49,
+          56,
+          63
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma",
+          "url": "https://lu.ma/fcu0oai3",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "luma-evt-tFq37nBl202oMyh",
+      "slug": "luma-figure-drawing",
+      "title": "Figure Drawing",
+      "summary": "Live Luma Los Angeles event at Dostana House (Westside).",
+      "curatedNote": "Hosted by The Casual Creative on Luma LA.",
+      "category": "party_social",
+      "venueName": "Dostana House",
+      "address": "Dostana House, 798 Main St, Venice, CA 90291, USA",
+      "neighborhood": "westside",
+      "subNeighborhood": "Westside",
+      "lat": 33.9931,
+      "lng": -118.47461,
+      "startIso": "2027-01-11T02:00:00.000Z",
+      "endIso": "2027-01-11T04:30:00.000Z",
+      "priceLabel": "$48 (10 left)",
+      "ageOrFormat": "Ticketed",
+      "lineup": [
+        "The Casual Creative"
+      ],
+      "source": "Luma",
+      "parentUrl": "https://lu.ma/Jan1figure",
+      "flyerUrl": "https://images.lumacdn.com/uploads/a7/e09394b8-8ce0-42c7-aebc-0504b9df8458.jpg",
+      "tags": [
+        "Luma Live",
+        "Westside"
+      ],
+      "hype": {
+        "score": 63,
+        "tier": "elevated",
+        "rsvpCount": 40,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 60,
+        "sparkline": [
+          20,
+          27,
+          34,
+          42,
+          49,
+          56,
+          63
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma",
+          "url": "https://lu.ma/Jan1figure",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "luma-evt-YGZEloPxhNBFJ3e",
+      "slug": "luma-mocktail-class-learn-zero-proof-mixology",
+      "title": "Mocktail Class: Learn Zero Proof Mixology",
+      "summary": "Live Luma Los Angeles event at Burden of Proof (Pasadena).",
+      "curatedNote": "Hosted by Burden of Proof on Luma LA.",
+      "category": "party_social",
+      "venueName": "Burden of Proof",
+      "address": "Old Pasadena, CA",
+      "neighborhood": "nela",
+      "subNeighborhood": "Pasadena",
+      "lat": 34.1159457,
+      "lng": -118.1565455,
+      "startIso": "2027-01-21T02:30:00.000Z",
+      "endIso": "2027-01-21T04:30:00.000Z",
+      "priceLabel": "$55 (12 left)",
+      "ageOrFormat": "Ticketed",
+      "lineup": [
+        "Burden of Proof"
+      ],
+      "source": "Luma",
+      "parentUrl": "https://lu.ma/u3j2762n",
+      "flyerUrl": "https://images.lumacdn.com/event-covers/ua/667d6223-6a1a-48e6-bdb6-c55183ae218a.png",
+      "tags": [
+        "Luma Live",
+        "Pasadena"
+      ],
+      "hype": {
+        "score": 63,
+        "tier": "elevated",
+        "rsvpCount": 40,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 60,
+        "sparkline": [
+          20,
+          27,
+          34,
+          42,
+          49,
+          56,
+          63
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma",
+          "url": "https://lu.ma/u3j2762n",
           "kind": "primary"
         }
       ]
