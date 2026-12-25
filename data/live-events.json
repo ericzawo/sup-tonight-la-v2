@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-24T20:24:59.803Z",
+  "updatedAt": "2026-12-25T02:51:33.614Z",
   "weather": {
-    "tempF": 64,
-    "feelsLikeF": 57,
-    "windMph": 3,
-    "condition": "Partly Cloudy",
-    "isDay": true,
-    "updatedAt": "2026-12-24T12:15"
+    "tempF": 54,
+    "feelsLikeF": 48,
+    "windMph": 5,
+    "condition": "Marine Layer",
+    "isDay": false,
+    "updatedAt": "2026-12-24T18:45"
   },
   "liveSourcesFetched": {
     "residentAdvisor": 28,
@@ -24,7 +24,7 @@
     "substacks": 0,
     "substackPubs": 9,
     "timeOutLA": 18,
-    "vidiots": 10,
+    "vidiots": 0,
     "curateLA": 0,
     "verifiedBaseline": 22
   },
@@ -136,8 +136,8 @@
       "id": "ra-2578671",
       "slug": "ra-smd-nye-2578671",
       "title": "SMD - NYE",
-      "summary": "Resident Advisor LA listing featuring DJ Holographic, Juan Maclean at TBA - Downtown LA (DTLA). 1,525 people tracking this event on RA.",
-      "curatedNote": "1,525+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor LA listing featuring DJ Holographic, Juan Maclean at TBA - Downtown LA (DTLA). 1,535 people tracking this event on RA.",
+      "curatedNote": "1,535+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "TBA - Downtown LA",
       "address": "DTLA, Los Angeles",
@@ -158,13 +158,13 @@
       "flyerUrl": "https://images.ra.co/850287d572de6d456c875fe04ffb8c2b3125a529.jpg",
       "tags": [
         "RA Live",
-        "1525+ on RA",
+        "1535+ on RA",
         "DJ Holographic"
       ],
       "hype": {
         "score": 98,
         "tier": "critical",
-        "rsvpCount": 1525,
+        "rsvpCount": 1535,
         "velocityLabel": "+130/hr",
         "sourceMentions": 3,
         "capacityPct": 94,
@@ -227,14 +227,14 @@
       "flyerUrl": "https://images.ra.co/e6c09f27eeaf6d3150e7b57bc118677b09671e83.jpg",
       "tags": [
         "RA Live",
-        "561+ on RA",
+        "578+ on RA",
         "Boris"
       ],
       "hype": {
         "score": 95,
         "tier": "critical",
-        "rsvpCount": 561,
-        "velocityLabel": "+48/hr",
+        "rsvpCount": 578,
+        "velocityLabel": "+49/hr",
         "sourceMentions": 3,
         "capacityPct": 91,
         "sparkline": [
@@ -303,8 +303,8 @@
       "hype": {
         "score": 95,
         "tier": "critical",
-        "rsvpCount": 335,
-        "velocityLabel": "+28/hr",
+        "rsvpCount": 346,
+        "velocityLabel": "+29/hr",
         "sourceMentions": 5,
         "capacityPct": 85,
         "sparkline": [
@@ -373,8 +373,8 @@
       "hype": {
         "score": 93,
         "tier": "critical",
-        "rsvpCount": 447,
-        "velocityLabel": "+38/hr",
+        "rsvpCount": 470,
+        "velocityLabel": "+40/hr",
         "sourceMentions": 2,
         "capacityPct": 89,
         "sparkline": [
@@ -503,7 +503,7 @@
       "hype": {
         "score": 91,
         "tier": "critical",
-        "rsvpCount": 273,
+        "rsvpCount": 276,
         "velocityLabel": "+23/hr",
         "sourceMentions": 4,
         "capacityPct": 85,
@@ -1275,8 +1275,8 @@
       "id": "ra-2564905",
       "slug": "ra-work-x-dirty-epic-x-hayes-cravo-n-rbak-temudo-vil-insica-2564905",
       "title": "WORK x Dirty Epic x HAYES: Cravo, Nørbak, Temudo, VIL, Insical & Ønyx",
-      "summary": "Resident Advisor LA listing featuring CRAVO, Nørbak, Temudo, VIL (PT) at TBA - Los Angeles (DTLA). 339 people tracking this event on RA.",
-      "curatedNote": "339+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor LA listing featuring CRAVO, Nørbak, Temudo, VIL (PT) at TBA - Los Angeles (DTLA). 342 people tracking this event on RA.",
+      "curatedNote": "342+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "TBA - Los Angeles",
       "address": "DTLA, Los Angeles",
@@ -1307,7 +1307,7 @@
       "hype": {
         "score": 86,
         "tier": "high",
-        "rsvpCount": 339,
+        "rsvpCount": 342,
         "velocityLabel": "+29/hr",
         "sourceMentions": 2,
         "capacityPct": 83,
@@ -2171,7 +2171,7 @@
       "hype": {
         "score": 84,
         "tier": "high",
-        "rsvpCount": 237,
+        "rsvpCount": 240,
         "velocityLabel": "+20/hr",
         "sourceMentions": 2,
         "capacityPct": 81,
@@ -2233,7 +2233,7 @@
       "hype": {
         "score": 84,
         "tier": "high",
-        "rsvpCount": 196,
+        "rsvpCount": 201,
         "velocityLabel": "+17/hr",
         "sourceMentions": 2,
         "capacityPct": 81,
@@ -2535,331 +2535,6 @@
       }
     },
     {
-      "id": "vidiots-club-kid",
-      "slug": "vidiots-club-kid",
-      "title": "Club Kid — Vidiots",
-      "summary": "The hottest club in the city is our microcinema as we bring you Jordan Firstman's joyously queer triumph to cure your holiday blues!",
-      "curatedNote": "Repertory cinema screening at Eagle Theatre; MUBI lobby bar open before showtime.",
-      "category": "film",
-      "venueName": "Vidiots Eagle Theatre",
-      "address": "4884 Eagle Rock Blvd, Eagle Rock",
-      "neighborhood": "nela",
-      "subNeighborhood": "Eagle Rock",
-      "lat": 34.1362,
-      "lng": -118.2145,
-      "startIso": "2026-12-24T12:30:00-08:00",
-      "endIso": "2026-12-24T14:39:00-08:00",
-      "priceLabel": "$10 · Vidiots",
-      "ageOrFormat": "4K / Repertory",
-      "lineup": [
-        "Dir. Jordan Firstman"
-      ],
-      "source": "Vidiots",
-      "parentUrl": "https://vidiotsfoundation.org/purchase/5043989/",
-      "flyerUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/249/2026/12/03152012/GS_A24_CLU_KeyArt_QuoteAd_27x40_FIN02_Sm-scaled.jpg",
-      "tags": [
-        "Vidiots Live",
-        "Cinema",
-        "Eagle Rock"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 155,
-        "velocityLabel": "+13/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Vidiots",
-          "url": "https://vidiotsfoundation.org/purchase/5043989/",
-          "kind": "primary"
-        },
-        {
-          "name": "Vidiots Eagle Rock (IG)",
-          "handle": "@vidiots",
-          "url": "https://www.instagram.com/vidiots/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@vidiots",
-        "url": "https://www.instagram.com/vidiots/",
-        "label": "Vidiots Eagle Rock (IG)"
-      }
-    },
-    {
-      "id": "vidiots-godzilla-minus-zero",
-      "slug": "vidiots-godzilla-minus-zero",
-      "title": "Godzilla Minus Zero — Vidiots",
-      "summary": "The King of the Monsters is about to invade our microcinema, and the original Kaiju baddie is ready for an onslaught of action!",
-      "curatedNote": "Repertory cinema screening at Eagle Theatre; MUBI lobby bar open before showtime.",
-      "category": "film",
-      "venueName": "Vidiots Eagle Theatre",
-      "address": "4884 Eagle Rock Blvd, Eagle Rock",
-      "neighborhood": "nela",
-      "subNeighborhood": "Eagle Rock",
-      "lat": 34.1362,
-      "lng": -118.2145,
-      "startIso": "2026-12-24T15:30:00-08:00",
-      "endIso": "2026-12-24T17:52:00-08:00",
-      "priceLabel": "$10 · Vidiots",
-      "ageOrFormat": "4K / Repertory",
-      "lineup": [
-        "Dir. Takashi Yamazaki"
-      ],
-      "source": "Vidiots",
-      "parentUrl": "https://vidiotsfoundation.org/purchase/5043986/",
-      "flyerUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/249/2026/11/24133829/hSmIJluOJmTWvJs4d7kHRxjc8s8-1-scaled.jpg",
-      "tags": [
-        "Vidiots Live",
-        "Cinema",
-        "Eagle Rock"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 155,
-        "velocityLabel": "+13/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Vidiots",
-          "url": "https://vidiotsfoundation.org/purchase/5043986/",
-          "kind": "primary"
-        },
-        {
-          "name": "Vidiots Eagle Rock (IG)",
-          "handle": "@vidiots",
-          "url": "https://www.instagram.com/vidiots/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@vidiots",
-        "url": "https://www.instagram.com/vidiots/",
-        "label": "Vidiots Eagle Rock (IG)"
-      }
-    },
-    {
-      "id": "vidiots-die-hard",
-      "slug": "vidiots-die-hard",
-      "title": "Die Hard — Vidiots",
-      "summary": "You know we couldn't bring you a holiday season without this action-packed Christmas Banger!",
-      "curatedNote": "Repertory cinema screening at Eagle Theatre; MUBI lobby bar open before showtime.",
-      "category": "film",
-      "venueName": "Vidiots Eagle Theatre",
-      "address": "4884 Eagle Rock Blvd, Eagle Rock",
-      "neighborhood": "nela",
-      "subNeighborhood": "Eagle Rock",
-      "lat": 34.1362,
-      "lng": -118.2145,
-      "startIso": "2026-12-24T16:00:00-08:00",
-      "endIso": "2026-12-24T18:19:00-08:00",
-      "priceLabel": "$12 · Vidiots",
-      "ageOrFormat": "4K / Repertory",
-      "lineup": [
-        "Dir. John McTiernan"
-      ],
-      "source": "Vidiots",
-      "parentUrl": "https://vidiotsfoundation.org/purchase/4918336/",
-      "flyerUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/249/2023/11/27130211/yFihWxQcmqcaBR31QM6Y8gT6aYV.jpg",
-      "tags": [
-        "Vidiots Live",
-        "Cinema",
-        "Eagle Rock"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 155,
-        "velocityLabel": "+13/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Vidiots",
-          "url": "https://vidiotsfoundation.org/purchase/4918336/",
-          "kind": "primary"
-        },
-        {
-          "name": "Vidiots Eagle Rock (IG)",
-          "handle": "@vidiots",
-          "url": "https://www.instagram.com/vidiots/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@vidiots",
-        "url": "https://www.instagram.com/vidiots/",
-        "label": "Vidiots Eagle Rock (IG)"
-      }
-    },
-    {
-      "id": "vidiots-the-wizard-of-oz",
-      "slug": "vidiots-the-wizard-of-oz",
-      "title": "The Wizard of Oz — Vidiots",
-      "summary": "Spend your holidays with Vidiots in the wonderful world of Oz!",
-      "curatedNote": "Repertory cinema screening at Eagle Theatre; MUBI lobby bar open before showtime.",
-      "category": "film",
-      "venueName": "Vidiots Eagle Theatre",
-      "address": "4884 Eagle Rock Blvd, Eagle Rock",
-      "neighborhood": "nela",
-      "subNeighborhood": "Eagle Rock",
-      "lat": 34.1362,
-      "lng": -118.2145,
-      "startIso": "2026-12-25T16:00:00-08:00",
-      "endIso": "2026-12-25T17:49:00-08:00",
-      "priceLabel": "$12 · Vidiots",
-      "ageOrFormat": "4K / Repertory",
-      "lineup": [
-        "Dir. Victor Fleming"
-      ],
-      "source": "Vidiots",
-      "parentUrl": "https://vidiotsfoundation.org/purchase/4918337/",
-      "flyerUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/249/2023/12/03135235/wizardoz.jpg",
-      "tags": [
-        "Vidiots Live",
-        "Cinema",
-        "Eagle Rock"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 155,
-        "velocityLabel": "+13/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Vidiots",
-          "url": "https://vidiotsfoundation.org/purchase/4918337/",
-          "kind": "primary"
-        },
-        {
-          "name": "Vidiots Eagle Rock (IG)",
-          "handle": "@vidiots",
-          "url": "https://www.instagram.com/vidiots/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@vidiots",
-        "url": "https://www.instagram.com/vidiots/",
-        "label": "Vidiots Eagle Rock (IG)"
-      }
-    },
-    {
-      "id": "vidiots-bitter-christmas",
-      "slug": "vidiots-bitter-christmas",
-      "title": "Bitter Christmas — Vidiots",
-      "summary": "May your holidays be as vibrant and heartfelt as this bittersweet treasure of a film from maestro Pedro Almodóvar. Narrating the close relationship between reality and fiction, between inspiration and life, this gorgeous treasure from one of the greatest livin",
-      "curatedNote": "Repertory cinema screening at Eagle Theatre; MUBI lobby bar open before showtime.",
-      "category": "film",
-      "venueName": "Vidiots Eagle Theatre",
-      "address": "4884 Eagle Rock Blvd, Eagle Rock",
-      "neighborhood": "nela",
-      "subNeighborhood": "Eagle Rock",
-      "lat": 34.1362,
-      "lng": -118.2145,
-      "startIso": "2026-12-25T19:30:00-08:00",
-      "endIso": "2026-12-25T21:28:00-08:00",
-      "priceLabel": "$10 · Vidiots",
-      "ageOrFormat": "4K / Repertory",
-      "lineup": [
-        "Dir. Pedro Almodóvar"
-      ],
-      "source": "Vidiots",
-      "parentUrl": "https://vidiotsfoundation.org/purchase/5043991/",
-      "flyerUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/249/2026/12/04114951/SONY-BCMI-07_DigitalPoster_1934x2866-scaled.jpg",
-      "tags": [
-        "Vidiots Live",
-        "Cinema",
-        "Eagle Rock"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 155,
-        "velocityLabel": "+13/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Vidiots",
-          "url": "https://vidiotsfoundation.org/purchase/5043991/",
-          "kind": "primary"
-        },
-        {
-          "name": "Vidiots Eagle Rock (IG)",
-          "handle": "@vidiots",
-          "url": "https://www.instagram.com/vidiots/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@vidiots",
-        "url": "https://www.instagram.com/vidiots/",
-        "label": "Vidiots Eagle Rock (IG)"
-      }
-    },
-    {
       "id": "venicewest-grateful-brunch-12-26-1226",
       "slug": "venicewest-grateful-brunch-12-26",
       "title": "GRATEFUL BRUNCH (12/26)",
@@ -2922,329 +2597,6 @@
         "handle": "@thevenicewest",
         "url": "https://www.instagram.com/thevenicewest/",
         "label": "The Venice West (IG)"
-      }
-    },
-    {
-      "id": "vidiots-alice-in-wonderland",
-      "slug": "vidiots-alice-in-wonderland",
-      "title": "Alice in Wonderland — Vidiots",
-      "summary": "We're all mad here!",
-      "curatedNote": "Repertory cinema screening at Eagle Theatre; MUBI lobby bar open before showtime.",
-      "category": "film",
-      "venueName": "Vidiots Eagle Theatre",
-      "address": "4884 Eagle Rock Blvd, Eagle Rock",
-      "neighborhood": "nela",
-      "subNeighborhood": "Eagle Rock",
-      "lat": 34.1362,
-      "lng": -118.2145,
-      "startIso": "2026-12-26T12:00:00-08:00",
-      "endIso": "2026-12-26T13:22:00-08:00",
-      "priceLabel": "$12 · Vidiots",
-      "ageOrFormat": "4K / Repertory",
-      "lineup": [
-        "Dir. Clyde Geronimi, Hamilton Luske, Wilfred Jackson"
-      ],
-      "source": "Vidiots",
-      "parentUrl": "https://vidiotsfoundation.org/purchase/4914090/",
-      "flyerUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/249/2023/12/14130450/20cvfwfaFqNbe9Fc3VEHJuPRxmn.jpg",
-      "tags": [
-        "Vidiots Live",
-        "Cinema",
-        "Eagle Rock"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 155,
-        "velocityLabel": "+13/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Vidiots",
-          "url": "https://vidiotsfoundation.org/purchase/4914090/",
-          "kind": "primary"
-        },
-        {
-          "name": "Vidiots Eagle Rock (IG)",
-          "handle": "@vidiots",
-          "url": "https://www.instagram.com/vidiots/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@vidiots",
-        "url": "https://www.instagram.com/vidiots/",
-        "label": "Vidiots Eagle Rock (IG)"
-      }
-    },
-    {
-      "id": "vidiots-catvideofest-2026",
-      "slug": "vidiots-catvideofest-2026",
-      "title": "CatVideoFest 2026 — Vidiots",
-      "summary": "Our fuzzy overlords return to the big screen! There's no cure for the holiday blues like hundreds of kitties!",
-      "curatedNote": "Repertory cinema screening at Eagle Theatre; MUBI lobby bar open before showtime.",
-      "category": "film",
-      "venueName": "Vidiots Eagle Theatre",
-      "address": "4884 Eagle Rock Blvd, Eagle Rock",
-      "neighborhood": "nela",
-      "subNeighborhood": "Eagle Rock",
-      "lat": 34.1362,
-      "lng": -118.2145,
-      "startIso": "2026-12-26T13:00:00-08:00",
-      "endIso": "2026-12-26T14:17:00-08:00",
-      "priceLabel": "$10 · Vidiots",
-      "ageOrFormat": "4K / Repertory",
-      "lineup": [],
-      "source": "Vidiots",
-      "parentUrl": "https://vidiotsfoundation.org/purchase/5044012/",
-      "flyerUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/249/2026/07/11090412/CVF_holiday26_3x4_03b.jpg",
-      "tags": [
-        "Vidiots Live",
-        "Cinema",
-        "Eagle Rock"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 155,
-        "velocityLabel": "+13/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Vidiots",
-          "url": "https://vidiotsfoundation.org/purchase/5044012/",
-          "kind": "primary"
-        },
-        {
-          "name": "Vidiots Eagle Rock (IG)",
-          "handle": "@vidiots",
-          "url": "https://www.instagram.com/vidiots/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@vidiots",
-        "url": "https://www.instagram.com/vidiots/",
-        "label": "Vidiots Eagle Rock (IG)"
-      }
-    },
-    {
-      "id": "vidiots-the-apartment",
-      "slug": "vidiots-the-apartment",
-      "title": "The Apartment — Vidiots",
-      "summary": "Join us for this adorably romantic classic from Billy Wilder! With a special introduction from Vidiots Founding Member, writer/producer Jaclyn Moore!",
-      "curatedNote": "Repertory cinema screening at Eagle Theatre; MUBI lobby bar open before showtime.",
-      "category": "film",
-      "venueName": "Vidiots Eagle Theatre",
-      "address": "4884 Eagle Rock Blvd, Eagle Rock",
-      "neighborhood": "nela",
-      "subNeighborhood": "Eagle Rock",
-      "lat": 34.1362,
-      "lng": -118.2145,
-      "startIso": "2026-12-26T14:45:00-08:00",
-      "endIso": "2026-12-26T16:57:00-08:00",
-      "priceLabel": "$12 · Vidiots",
-      "ageOrFormat": "4K / Repertory",
-      "lineup": [
-        "Dir. Billy Wilder"
-      ],
-      "source": "Vidiots",
-      "parentUrl": "https://vidiotsfoundation.org/purchase/4914089/",
-      "flyerUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/249/2023/12/13101420/apartmentbw-scaled.jpg",
-      "tags": [
-        "Vidiots Live",
-        "Cinema",
-        "Eagle Rock"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 155,
-        "velocityLabel": "+13/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Vidiots",
-          "url": "https://vidiotsfoundation.org/purchase/4914089/",
-          "kind": "primary"
-        },
-        {
-          "name": "Vidiots Eagle Rock (IG)",
-          "handle": "@vidiots",
-          "url": "https://www.instagram.com/vidiots/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@vidiots",
-        "url": "https://www.instagram.com/vidiots/",
-        "label": "Vidiots Eagle Rock (IG)"
-      }
-    },
-    {
-      "id": "vidiots-the-friend-s-house-is-here",
-      "slug": "vidiots-the-friend-s-house-is-here",
-      "title": "The Friend's House is Here — Vidiots",
-      "summary": "Shot covertly but far removed from familiar portrayals of Iran, directors Maryam Ataei and Hossein Keshavarz blur the boundaries between theatrical performance and lived experience, crafting a luminous portrait of sisterhood where art becomes inseparable from ",
-      "curatedNote": "Repertory cinema screening at Eagle Theatre; MUBI lobby bar open before showtime.",
-      "category": "film",
-      "venueName": "Vidiots Eagle Theatre",
-      "address": "4884 Eagle Rock Blvd, Eagle Rock",
-      "neighborhood": "nela",
-      "subNeighborhood": "Eagle Rock",
-      "lat": 34.1362,
-      "lng": -118.2145,
-      "startIso": "2026-12-26T16:00:00-08:00",
-      "endIso": "2026-12-26T17:44:00-08:00",
-      "priceLabel": "$10 · Vidiots",
-      "ageOrFormat": "4K / Repertory",
-      "lineup": [
-        "Dir. Hossein Keshavarz, Maryam Ataei"
-      ],
-      "source": "Vidiots",
-      "parentUrl": "https://vidiotsfoundation.org/purchase/5044013/",
-      "flyerUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/249/2026/12/03114218/zo4rofwJQqdQPrjzA3bA4UVXCIK-scaled.jpg",
-      "tags": [
-        "Vidiots Live",
-        "Cinema",
-        "Eagle Rock"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 155,
-        "velocityLabel": "+13/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Vidiots",
-          "url": "https://vidiotsfoundation.org/purchase/5044013/",
-          "kind": "primary"
-        },
-        {
-          "name": "Vidiots Eagle Rock (IG)",
-          "handle": "@vidiots",
-          "url": "https://www.instagram.com/vidiots/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@vidiots",
-        "url": "https://www.instagram.com/vidiots/",
-        "label": "Vidiots Eagle Rock (IG)"
-      }
-    },
-    {
-      "id": "vidiots-new-york-new-york",
-      "slug": "vidiots-new-york-new-york",
-      "title": "New York, New York — Vidiots",
-      "summary": "Get ready for Martin Scorsese to bring you a little razzle dazzle over the holidays with this dazzling musical extravaganza starring a magnetic Liza Minnelli and Robert De Niro.",
-      "curatedNote": "Repertory cinema screening at Eagle Theatre; MUBI lobby bar open before showtime.",
-      "category": "film",
-      "venueName": "Vidiots Eagle Theatre",
-      "address": "4884 Eagle Rock Blvd, Eagle Rock",
-      "neighborhood": "nela",
-      "subNeighborhood": "Eagle Rock",
-      "lat": 34.1362,
-      "lng": -118.2145,
-      "startIso": "2026-12-26T18:00:00-08:00",
-      "endIso": "2026-12-26T20:50:00-08:00",
-      "priceLabel": "$12 · Vidiots",
-      "ageOrFormat": "4K / Repertory",
-      "lineup": [
-        "Dir. Martin Scorsese"
-      ],
-      "source": "Vidiots",
-      "parentUrl": "https://vidiotsfoundation.org/purchase/4914076/",
-      "flyerUrl": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/249/2026/11/05152151/1nD40aUcPAxYdE1WxERrTjZuFGe.jpg",
-      "tags": [
-        "Vidiots Live",
-        "Cinema",
-        "Eagle Rock"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 155,
-        "velocityLabel": "+13/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Vidiots",
-          "url": "https://vidiotsfoundation.org/purchase/4914076/",
-          "kind": "primary"
-        },
-        {
-          "name": "Vidiots Eagle Rock (IG)",
-          "handle": "@vidiots",
-          "url": "https://www.instagram.com/vidiots/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@vidiots",
-        "url": "https://www.instagram.com/vidiots/",
-        "label": "Vidiots Eagle Rock (IG)"
       }
     },
     {
@@ -4034,7 +3386,7 @@
       "id": "ra-2581239",
       "slug": "ra-polo-pan-new-year-s-eve-2581239",
       "title": "Polo & Pan New Year's Eve",
-      "summary": "Resident Advisor LA listing featuring Polo & Pan at East End Studios - Mission Campus (DTLA). 202 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring Polo & Pan at East End Studios - Mission Campus (DTLA). 210 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "East End Studios - Mission Campus",
       "address": "2233 Jesse St, Los Angeles, CA 90023",
@@ -4060,8 +3412,8 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 202,
-        "velocityLabel": "+17/hr",
+        "rsvpCount": 210,
+        "velocityLabel": "+18/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
         "sparkline": [
@@ -4098,7 +3450,7 @@
       "id": "ra-2611233",
       "slug": "ra-closer-x-tyf-present-moondance-nye-with-facu-baez-2611233",
       "title": "CLOSER x TYF present MOONDANCE (NYE) with Facu Baez",
-      "summary": "Resident Advisor LA listing featuring FACU BAEZ, DANNY G LUVS U at Closer Private Warehouse (DTLA). 220 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring FACU BAEZ, DANNY G LUVS U at Closer Private Warehouse (DTLA). 221 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "Closer Private Warehouse",
       "address": "Olive Street, 90013",
@@ -4125,7 +3477,7 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 220,
+        "rsvpCount": 221,
         "velocityLabel": "+19/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
@@ -4973,7 +4325,7 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 198,
+        "rsvpCount": 199,
         "velocityLabel": "+17/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
@@ -5939,7 +5291,7 @@
       "hype": {
         "score": 80,
         "tier": "high",
-        "rsvpCount": 84,
+        "rsvpCount": 88,
         "velocityLabel": "+8/hr",
         "sourceMentions": 4,
         "capacityPct": 75,
@@ -6794,7 +6146,7 @@
       "id": "ra-2596364",
       "slug": "ra-mistletopia-2596364",
       "title": "MISTLETOPIA",
-      "summary": "Resident Advisor LA listing featuring NAP (MX), Gay Felony, Erik Vehmeyer at TBA - DTLA (DTLA). 94 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring NAP (MX), Gay Felony, Erik Vehmeyer at TBA - DTLA (DTLA). 102 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "TBA - DTLA",
       "address": "DTLA, Los Angeles",
@@ -6822,8 +6174,8 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 94,
-        "velocityLabel": "+8/hr",
+        "rsvpCount": 102,
+        "velocityLabel": "+9/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
         "sparkline": [
@@ -7136,7 +6488,7 @@
       "lng": -118.22963,
       "startIso": "2026-12-26T18:00:00.000Z",
       "endIso": "2026-12-26T20:00:00.000Z",
-      "priceLabel": "Free (Approval) (1 left)",
+      "priceLabel": "Free (Approval) (2 left)",
       "ageOrFormat": "RSVP Only",
       "lineup": [
         "Clinton Suh"
@@ -7257,7 +6609,7 @@
       "lat": 34.04124,
       "lng": -118.23958,
       "startIso": "2026-12-26T20:00:00-08:00",
-      "priceLabel": "$27.60",
+      "priceLabel": "$27.6",
       "ageOrFormat": "21+",
       "lineup": [
         "The Gift Of Afters: Bella Cosmic",
@@ -7597,7 +6949,7 @@
       "lng": -118.14118119999999,
       "startIso": "2026-12-27T18:00:00.000Z",
       "endIso": "2026-12-27T23:00:00.000Z",
-      "priceLabel": "$85 (1 left)",
+      "priceLabel": "$85",
       "ageOrFormat": "Ticketed",
       "lineup": [
         "Cera Sera Studio"
@@ -7639,7 +6991,7 @@
       "id": "ra-2611192",
       "slug": "ra-trommel-x-sunday-sessions-la-vinyl-only-open-air-2611192",
       "title": "trommel x Sunday Sessions LA (Vinyl Only) Open Air",
-      "summary": "Resident Advisor LA listing featuring Hank (US), LUKE (3), Krane, Miro ( Stereokitchen ) at 630 S Anderson Street (DTLA). 115 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring Hank (US), LUKE (3), Krane, Miro ( Stereokitchen ) at 630 S Anderson Street (DTLA). 127 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "630 S Anderson Street",
       "address": "630 S Anderson St. Los Angeles, 90023",
@@ -7668,8 +7020,8 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 115,
-        "velocityLabel": "+10/hr",
+        "rsvpCount": 127,
+        "velocityLabel": "+11/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
         "sparkline": [
@@ -7706,7 +7058,7 @@
       "id": "ra-2540786",
       "slug": "ra-if-you-know-you-know-nye-countdown-to-2027-2540786",
       "title": "If You Know You Know NYE Countdown to 2027",
-      "summary": "Resident Advisor LA listing featuring Alex Pastor, Annika Wolfe, ALKMST, Clarissa Jacks at TBA - IYKYK (DTLA). 82 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring Alex Pastor, Annika Wolfe, ALKMST, Clarissa Jacks at TBA - IYKYK (DTLA). 85 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "TBA - IYKYK",
       "address": "DTLA, Los Angeles",
@@ -7736,7 +7088,7 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 82,
+        "rsvpCount": 85,
         "velocityLabel": "+8/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
@@ -7881,7 +7233,7 @@
       "id": "ra-2589101",
       "slug": "ra-dixon-maceo-plex-mano-le-tough-2589101",
       "title": "Dixon / Maceo Plex / Mano Le Tough",
-      "summary": "Resident Advisor LA listing featuring Dixon, Maceo Plex, Mano Le Tough at East End Studios - Mission Campus (DTLA). 115 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring Dixon, Maceo Plex, Mano Le Tough at East End Studios - Mission Campus (DTLA). 118 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "East End Studios - Mission Campus",
       "address": "2233 Jesse St, Los Angeles, CA 90023",
@@ -7909,7 +7261,7 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 115,
+        "rsvpCount": 118,
         "velocityLabel": "+10/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
@@ -8210,6 +7562,286 @@
       ]
     },
     {
+      "id": "luma-evt-OjMxxWTqXlihw6u",
+      "slug": "luma-party-with-strangers",
+      "title": "Party with Strangers",
+      "summary": "Live Luma Los Angeles event at IcePass Sauna & Cold Plunge Club (Westside).",
+      "curatedNote": "Hosted by Seek Discomfort, Kabir, Sasha Patil on Luma LA.",
+      "category": "party_social",
+      "venueName": "IcePass Sauna & Cold Plunge Club",
+      "address": "IcePass Sauna & Cold Plunge Club, 711 Hampton Dr, Venice, CA 90291, USA",
+      "neighborhood": "westside",
+      "subNeighborhood": "Westside",
+      "lat": 33.99383,
+      "lng": -118.4748,
+      "startIso": "2027-01-09T20:00:00.000Z",
+      "endIso": "2027-01-09T22:00:00.000Z",
+      "priceLabel": "$25–$27",
+      "ageOrFormat": "Ticketed",
+      "lineup": [
+        "Seek Discomfort",
+        "Kabir",
+        "Sasha Patil"
+      ],
+      "source": "Luma",
+      "parentUrl": "https://lu.ma/tbza3551",
+      "flyerUrl": "https://images.lumacdn.com/uploads/6u/9fc86810-6576-4bf7-9e25-dba4def9f208.jpg",
+      "tags": [
+        "Luma Live",
+        "Westside"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 85,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma",
+          "url": "https://lu.ma/tbza3551",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "luma-evt-pmDNjM60tNLwyZD",
+      "slug": "luma-after-the-storm-1st-anniversary-dinner-social",
+      "title": "After the Storm: 1st Anniversary Dinner & Social",
+      "summary": "Live Luma Los Angeles event at Compass Rose (Mid-City).",
+      "curatedNote": "Hosted by After the Storm on Luma LA.",
+      "category": "food_drink",
+      "venueName": "Compass Rose",
+      "address": "Compass Rose, 4301 W Jefferson Blvd, Los Angeles, CA 90016, USA",
+      "neighborhood": "midcity",
+      "subNeighborhood": "Mid-City",
+      "lat": 34.02576,
+      "lng": -118.34325,
+      "startIso": "2027-01-11T01:00:00.000Z",
+      "endIso": "2027-01-11T05:00:00.000Z",
+      "priceLabel": "$7–$15",
+      "ageOrFormat": "Ticketed",
+      "lineup": [
+        "After the Storm"
+      ],
+      "source": "Luma",
+      "parentUrl": "https://lu.ma/fikloizc",
+      "flyerUrl": "https://images.lumacdn.com/uploads/ua/70e37178-70c7-4d6e-b990-7a8de042a7eb.jpg",
+      "tags": [
+        "Luma Live",
+        "Mid-City"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 85,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma",
+          "url": "https://lu.ma/fikloizc",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "luma-evt-z3FMx61Gokxb2DY",
+      "slug": "luma-shitty-movie-club-s-favorite-shitty-movie",
+      "title": "SHITTY MOVIE CLUB'S FAVORITE SHITTY MOVIE",
+      "summary": "Live Luma Los Angeles event at Clifton's DTLA (DTLA).",
+      "curatedNote": "Hosted by Shitty Movie Club on Luma LA.",
+      "category": "film",
+      "venueName": "Clifton's DTLA",
+      "address": "Clifton's DTLA, 648 S Broadway, Los Angeles, CA 90014, USA",
+      "neighborhood": "dtla",
+      "subNeighborhood": "DTLA",
+      "lat": 34.04535,
+      "lng": -118.25292,
+      "startIso": "2027-01-15T03:30:00.000Z",
+      "endIso": "2027-01-15T07:00:00.000Z",
+      "priceLabel": "$15",
+      "ageOrFormat": "Ticketed",
+      "lineup": [
+        "Shitty Movie Club"
+      ],
+      "source": "Luma",
+      "parentUrl": "https://lu.ma/smc231",
+      "flyerUrl": "https://images.lumacdn.com/uploads/yb/a4be1ab7-cd38-4adf-9f4c-9779aead675a.png",
+      "tags": [
+        "Luma Live",
+        "DTLA"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 85,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma",
+          "url": "https://lu.ma/smc231",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "luma-evt-1xoY4Q269pXtMoi",
+      "slug": "luma-in-your-dreams-vision-boards-pizza-pajama-party",
+      "title": "In Your Dreams: Vision Boards, Pizza + Pajama Party",
+      "summary": "Live Luma Los Angeles event at Pasadena, CA (Pasadena).",
+      "curatedNote": "Hosted by Playdate Pasadena on Luma LA.",
+      "category": "food_drink",
+      "venueName": "Pasadena, CA",
+      "address": "Old Pasadena, CA",
+      "neighborhood": "nela",
+      "subNeighborhood": "Pasadena",
+      "lat": 34.147048243335064,
+      "lng": -118.14904252493298,
+      "startIso": "2027-01-16T03:00:00.000Z",
+      "endIso": "2027-01-16T05:00:00.000Z",
+      "priceLabel": "$45 (16 left)",
+      "ageOrFormat": "Ticketed",
+      "lineup": [
+        "Playdate Pasadena"
+      ],
+      "source": "Luma",
+      "parentUrl": "https://lu.ma/visionboards",
+      "flyerUrl": "https://images.lumacdn.com/uploads/2m/5d7a4bec-8be7-4d41-914b-5b773eb8010d.png",
+      "tags": [
+        "Luma Live",
+        "Pasadena"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 85,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma",
+          "url": "https://lu.ma/visionboards",
+          "kind": "primary"
+        }
+      ]
+    },
+    {
+      "id": "luma-evt-rT2x1vLFDQ4oDlt",
+      "slug": "luma-the-age-of-worry-john-mayer-yebba-found-sound-la-pop-up-",
+      "title": "The Age of Worry (John Mayer / Yebba) • Found Sound LA 🩵 Pop-Up Choir",
+      "summary": "Live Luma Los Angeles event at Motivo LA (Eastside).",
+      "curatedNote": "Hosted by Found Sound, Grayson Villanueva, Angela S. Huang on Luma LA.",
+      "category": "party_social",
+      "venueName": "Motivo LA",
+      "address": "Motivo LA, 3509 Casitas Ave, Los Angeles, CA 90039, USA",
+      "neighborhood": "eastside",
+      "subNeighborhood": "Eastside",
+      "lat": 34.12015,
+      "lng": -118.2561,
+      "startIso": "2027-01-16T22:00:00.000Z",
+      "endIso": "2027-01-17T01:00:00.000Z",
+      "priceLabel": "$20–$50",
+      "ageOrFormat": "Ticketed",
+      "lineup": [
+        "Found Sound",
+        "Grayson Villanueva",
+        "Angela S. Huang"
+      ],
+      "source": "Luma",
+      "parentUrl": "https://lu.ma/ux6j5ga6",
+      "flyerUrl": "https://images.lumacdn.com/uploads/i9/3227c21e-cf4b-4af7-81ae-f77574b30b91.jpg",
+      "tags": [
+        "Luma Live",
+        "Eastside"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 85,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Luma",
+          "url": "https://lu.ma/ux6j5ga6",
+          "kind": "primary"
+        },
+        {
+          "name": "Sound Nightclub (IG)",
+          "handle": "@soundnightclub",
+          "url": "https://www.instagram.com/soundnightclub/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@soundnightclub",
+        "url": "https://www.instagram.com/soundnightclub/",
+        "label": "Sound Nightclub (IG)"
+      }
+    },
+    {
       "id": "founder-evt-kGySFym6FHgQCwe",
       "slug": "founder-los-angeles-physical-ai-workshop-and-meetup",
       "title": "Los Angeles Physical AI Workshop and Meetup",
@@ -8490,6 +8122,332 @@
         "handle": "@ai_losangeles",
         "url": "https://www.instagram.com/ai_losangeles/",
         "label": "AI LA (IG)"
+      }
+    },
+    {
+      "id": "ra-2589876",
+      "slug": "ra-surface-diy-xmas-with-kana-hishiya-hot-take-capes-more-2589876",
+      "title": "Surface DIY Xmas with Kana Hishiya, Hot Take, Capes + more",
+      "summary": "Flow State cofounder Hot Take brings their signature leftfield sound to this burgeoning underground DIY party, alongside local standouts Capes and Kana Hishiya.",
+      "curatedNote": "Resident Advisor Editor Pick",
+      "category": "party_social",
+      "venueName": "TBA",
+      "address": "DTLA, Los Angeles",
+      "neighborhood": "dtla",
+      "subNeighborhood": "DTLA",
+      "lat": 34.04203,
+      "lng": -118.23336,
+      "startIso": "2026-12-25T23:00:00-08:00",
+      "endIso": "2026-12-26T08:00:00-08:00",
+      "priceLabel": "$15",
+      "ageOrFormat": "21+",
+      "lineup": [
+        "Kana Hishiya",
+        "Hot Take",
+        "Capes"
+      ],
+      "source": "Resident Advisor",
+      "parentUrl": "https://ra.co/events/2589876",
+      "flyerUrl": "https://images.ra.co/a7d4fd4d3314c88a42b36e9577ec2409b7a91549.jpg",
+      "tags": [
+        "RA Live",
+        "DTLA",
+        "Kana Hishiya"
+      ],
+      "hype": {
+        "score": 74,
+        "tier": "elevated",
+        "rsvpCount": 48,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 4,
+        "capacityPct": 69,
+        "sparkline": [
+          28,
+          35,
+          43,
+          50,
+          57,
+          65,
+          72
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Resident Advisor",
+          "url": "https://ra.co/events/2589876",
+          "kind": "primary"
+        },
+        {
+          "name": "Sound Nightclub (IG)",
+          "handle": "@soundnightclub",
+          "url": "https://www.instagram.com/soundnightclub/",
+          "kind": "instagram"
+        },
+        {
+          "name": "19hz.info",
+          "url": "https://ra.co/events/2589876",
+          "kind": "primary"
+        },
+        {
+          "name": "Restless Nites LA (IG)",
+          "handle": "@restlessnites",
+          "url": "https://www.instagram.com/restlessnites/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@soundnightclub",
+        "url": "https://www.instagram.com/soundnightclub/",
+        "label": "Sound Nightclub (IG)"
+      }
+    },
+    {
+      "id": "timeout-paul-mccarthy-s-chocolate-factory",
+      "slug": "timeout-paul-mccarthy-s-chocolate-factory",
+      "title": "Paul McCarthy’s Chocolate Factory",
+      "summary": "What if Willy Wonka turned avant-garde performance artist? It might look like Paul McCarthy's landmark Chocolate Factory . This holiday season, the provocative artist's evolving work is coming to Chinatown as the Performance Art Museum turns its industrial war",
+      "curatedNote": "Editorial highlight in Time Out Los Angeles Weekend Picks.",
+      "category": "outdoors",
+      "venueName": "Chinatown",
+      "address": "Chinatown",
+      "neighborhood": "dtla",
+      "subNeighborhood": "DTLA",
+      "lat": 34.03701,
+      "lng": -118.23453,
+      "startIso": "2026-12-26T23:59:59-08:00",
+      "priceLabel": "Ticketed (See Link)",
+      "ageOrFormat": "All Ages",
+      "lineup": [],
+      "source": "Time Out LA",
+      "parentUrl": "https://www.timeout.com/los-angeles/art/paul-mccarthys-chocolate-factory",
+      "flyerUrl": "https://media.timeout.com/images/106460771/750/422/image.jpg",
+      "tags": [
+        "Time Out LA",
+        "Art",
+        "Contemporary art"
+      ],
+      "hype": {
+        "score": 73,
+        "tier": "elevated",
+        "rsvpCount": 140,
+        "velocityLabel": "+12/hr",
+        "sourceMentions": 2,
+        "capacityPct": 70,
+        "sparkline": [
+          29,
+          36,
+          44,
+          51,
+          58,
+          66,
+          73
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Time Out LA",
+          "url": "https://www.timeout.com/los-angeles/art/paul-mccarthys-chocolate-factory",
+          "kind": "primary"
+        },
+        {
+          "name": "Time Out LA (IG)",
+          "handle": "@timeoutla",
+          "url": "https://www.instagram.com/timeoutla/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@timeoutla",
+        "url": "https://www.instagram.com/timeoutla/",
+        "label": "Time Out LA (IG)"
+      }
+    },
+    {
+      "id": "timeout-sparkle-dtla",
+      "slug": "timeout-sparkle-dtla",
+      "title": "Sparkle DTLA",
+      "summary": "Step inside a Christmas tree made of lights during the return of this illuminated installation at Downtown shopping center the Bloc. Sparkle DTLA will light up the night with 18 million different hues through the end of the year, and every night you can catch ",
+      "curatedNote": "Editorial highlight in Time Out Los Angeles Weekend Picks.",
+      "category": "outdoors",
+      "venueName": "Downtown Financial District",
+      "address": "Downtown Financial District",
+      "neighborhood": "dtla",
+      "subNeighborhood": "DTLA",
+      "lat": 34.04475,
+      "lng": -118.2325,
+      "startIso": "2026-12-31T23:59:59-08:00",
+      "priceLabel": "Free / See Link",
+      "ageOrFormat": "All Ages",
+      "lineup": [],
+      "source": "Time Out LA",
+      "parentUrl": "https://www.timeout.com/los-angeles/things-to-do/sparkle-dtla",
+      "flyerUrl": "https://media.timeout.com/images/105946386/750/422/image.jpg",
+      "tags": [
+        "Time Out LA",
+        "Things to do",
+        "Downtown Financial District"
+      ],
+      "hype": {
+        "score": 73,
+        "tier": "elevated",
+        "rsvpCount": 85,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 70,
+        "sparkline": [
+          29,
+          36,
+          44,
+          51,
+          58,
+          66,
+          73
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Time Out LA",
+          "url": "https://www.timeout.com/los-angeles/things-to-do/sparkle-dtla",
+          "kind": "primary"
+        },
+        {
+          "name": "Time Out LA (IG)",
+          "handle": "@timeoutla",
+          "url": "https://www.instagram.com/timeoutla/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@timeoutla",
+        "url": "https://www.instagram.com/timeoutla/",
+        "label": "Time Out LA (IG)"
+      }
+    },
+    {
+      "id": "timeout-holiday-ice-rink-pershing-square",
+      "slug": "timeout-holiday-ice-rink-pershing-square",
+      "title": "Holiday Ice Rink Pershing Square",
+      "summary": "L.A. doesn't typically seem like much of a winter wonderland, until, that is, you create an ice skating rink right in the midst of Downtown skyscrapers. Come glide around and pretend there's snow on the ground at Pershing Square's outdoor holiday skating rink.",
+      "curatedNote": "Editorial highlight in Time Out Los Angeles Weekend Picks.",
+      "category": "outdoors",
+      "venueName": "Downtown Financial District",
+      "address": "Downtown Financial District",
+      "neighborhood": "dtla",
+      "subNeighborhood": "DTLA",
+      "lat": 34.03966,
+      "lng": -118.23984,
+      "startIso": "2027-01-03T23:59:59-08:00",
+      "priceLabel": "Ticketed (See Link)",
+      "ageOrFormat": "All Ages",
+      "lineup": [],
+      "source": "Time Out LA",
+      "parentUrl": "https://www.timeout.com/los-angeles/things-to-do/holiday-ice-rink-pershing-square",
+      "flyerUrl": "https://media.timeout.com/images/105555603/750/422/image.jpg",
+      "tags": [
+        "Time Out LA",
+        "Things to do",
+        "Ice skating"
+      ],
+      "hype": {
+        "score": 73,
+        "tier": "elevated",
+        "rsvpCount": 140,
+        "velocityLabel": "+12/hr",
+        "sourceMentions": 2,
+        "capacityPct": 70,
+        "sparkline": [
+          29,
+          36,
+          44,
+          51,
+          58,
+          66,
+          73
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Time Out LA",
+          "url": "https://www.timeout.com/los-angeles/things-to-do/holiday-ice-rink-pershing-square",
+          "kind": "primary"
+        },
+        {
+          "name": "Time Out LA (IG)",
+          "handle": "@timeoutla",
+          "url": "https://www.instagram.com/timeoutla/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@timeoutla",
+        "url": "https://www.instagram.com/timeoutla/",
+        "label": "Time Out LA (IG)"
+      }
+    },
+    {
+      "id": "timeout-l-a-kings-holiday-ice",
+      "slug": "timeout-l-a-kings-holiday-ice",
+      "title": "L.A. Kings Holiday Ice",
+      "summary": "The annual L.A. Kings ice skating rink presented by Coca-Cola once again returns to L.A. Live—now with a holiday village alongside the rink. Skate around the dazzling Christmas tree that stands in the middle of the outdoor rink, and take in an LED holiday ligh",
+      "curatedNote": "Editorial highlight in Time Out Los Angeles Weekend Picks.",
+      "category": "outdoors",
+      "venueName": "South Park",
+      "address": "South Park",
+      "neighborhood": "dtla",
+      "subNeighborhood": "DTLA",
+      "lat": 34.03944,
+      "lng": -118.2384,
+      "startIso": "2027-01-03T23:59:59-08:00",
+      "priceLabel": "Ticketed (See Link)",
+      "ageOrFormat": "All Ages",
+      "lineup": [],
+      "source": "Time Out LA",
+      "parentUrl": "https://www.timeout.com/los-angeles/things-to-do/l-a-kings-holiday-ice",
+      "flyerUrl": "https://media.timeout.com/images/105319625/750/422/image.jpg",
+      "tags": [
+        "Time Out LA",
+        "Things to do",
+        "Ice skating"
+      ],
+      "hype": {
+        "score": 73,
+        "tier": "elevated",
+        "rsvpCount": 140,
+        "velocityLabel": "+12/hr",
+        "sourceMentions": 2,
+        "capacityPct": 70,
+        "sparkline": [
+          29,
+          36,
+          44,
+          51,
+          58,
+          66,
+          73
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Time Out LA",
+          "url": "https://www.timeout.com/los-angeles/things-to-do/l-a-kings-holiday-ice",
+          "kind": "primary"
+        },
+        {
+          "name": "Time Out LA (IG)",
+          "handle": "@timeoutla",
+          "url": "https://www.instagram.com/timeoutla/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@timeoutla",
+        "url": "https://www.instagram.com/timeoutla/",
+        "label": "Time Out LA (IG)"
       }
     }
   ]
