@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T21:32:05.994Z",
+  "updatedAt": "2027-01-02T03:00:30.692Z",
   "weather": {
-    "tempF": 58,
-    "feelsLikeF": 56,
-    "windMph": 9,
+    "tempF": 53,
+    "feelsLikeF": 51,
+    "windMph": 6,
     "condition": "Light Rain",
-    "isDay": true,
-    "updatedAt": "2027-01-01T13:30"
+    "isDay": false,
+    "updatedAt": "2027-01-01T19:00"
   },
   "liveSourcesFetched": {
     "residentAdvisor": 26,
@@ -30,92 +30,19 @@
   },
   "substackDispatches": [
     {
-      "name": "LA unfolded",
-      "author": "LA unfolded",
-      "siteUrl": "https://launfolded.substack.com/",
-      "focus": "Weekly Weekend Ideas roundups covering LA concerts, exhibitions, pop-ups & openings.",
-      "latestTitle": "WEEKEND IDEAS: December 30 - January 3",
-      "latestUrl": "https://launfolded.substack.com/p/things-to-do-in-la-new-years-eve-weekend-december-30-january-3",
-      "latestDate": "2026-12-26T05:41:51.000Z",
-      "latestSnippet": "Free fireworks, a freezing ocean plunge and one last raclette by the sea.",
+      "name": "No Bad Days in LA",
+      "author": "No Bad Days in LA",
+      "siteUrl": "https://nobaddaysinla.substack.com/",
+      "focus": "LA nightlife, historic dive bars, Eastside culture & late-night street food dispatches.",
+      "latestTitle": "“People were vomiting in the bathroom.”",
+      "latestUrl": "https://nobaddaysinla.substack.com/p/people-were-vomiting-in-the-bathroom",
+      "latestDate": "2026-12-18T22:50:10.000Z",
+      "latestSnippet": "Some reports from the local corporate holiday party scene.",
       "eventsParsed": 0
     }
   ],
   "totalEvents": 125,
   "events": [
-    {
-      "id": "ra-2611338",
-      "slug": "ra-black-house-radio-new-year-s-day-2611338",
-      "title": "Black House Radio: New Year's Day",
-      "summary": "Kick it animal style at this day-to-night house party from BLACK HOUSE RADIO—expect sensual grooves and that classic house sound that takes you back to the backyard parties of yonder.",
-      "curatedNote": "Resident Advisor Editor Pick",
-      "category": "party_social",
-      "venueName": "ANIMAL LA",
-      "address": "428 S. Hewitt StLos Angeles, CA 90013",
-      "neighborhood": "dtla",
-      "subNeighborhood": "DTLA",
-      "lat": 34.03854,
-      "lng": -118.23256,
-      "startIso": "2027-01-01T14:00:00-08:00",
-      "endIso": "2027-01-02T02:00:00-08:00",
-      "priceLabel": "$15",
-      "ageOrFormat": "21+",
-      "lineup": [],
-      "source": "Resident Advisor",
-      "parentUrl": "https://ra.co/events/2611338",
-      "flyerUrl": "https://images.ra.co/1a5175e28b65900563a74d2014f81b858ab679a8.jpg",
-      "tags": [
-        "RA Live",
-        "DTLA"
-      ],
-      "hype": {
-        "score": 95,
-        "tier": "critical",
-        "rsvpCount": 464,
-        "velocityLabel": "+39/hr",
-        "sourceMentions": 4,
-        "capacityPct": 89,
-        "sparkline": [
-          49,
-          56,
-          64,
-          71,
-          78,
-          86,
-          93
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Resident Advisor",
-          "url": "https://ra.co/events/2611338",
-          "kind": "primary"
-        },
-        {
-          "name": "Sound Nightclub (IG)",
-          "handle": "@soundnightclub",
-          "url": "https://www.instagram.com/soundnightclub/",
-          "kind": "instagram"
-        },
-        {
-          "name": "19hz.info",
-          "url": "https://ra.co/events/2611338",
-          "kind": "primary"
-        },
-        {
-          "name": "Restless Nites LA (IG)",
-          "handle": "@restlessnites",
-          "url": "https://www.instagram.com/restlessnites/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@soundnightclub",
-        "url": "https://www.instagram.com/soundnightclub/",
-        "label": "Sound Nightclub (IG)"
-      }
-    },
     {
       "id": "founder-evt-PK1Xk0UArxlzQB6",
       "slug": "founder-la-tech-2027-kickoff",
@@ -147,8 +74,8 @@
       "hype": {
         "score": 95,
         "tier": "critical",
-        "rsvpCount": 448,
-        "velocityLabel": "+38/hr",
+        "rsvpCount": 458,
+        "velocityLabel": "+39/hr",
         "sourceMentions": 4,
         "capacityPct": 89,
         "sparkline": [
@@ -195,8 +122,8 @@
       "id": "ra-2593373",
       "slug": "ra-second-wind-lee-burridge-ry-x-jamiie-2593373",
       "title": "Second Wind: Lee Burridge, RY X, JAMIIE",
-      "summary": "Resident Advisor LA listing featuring Lee Burridge, RY X, JAMIIE, Lauren Nikohl at ORIGIN (DTLA). 483 people tracking this event on RA.",
-      "curatedNote": "483+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor LA listing featuring Lee Burridge, RY X, JAMIIE, Lauren Nikohl at ORIGIN (DTLA). 485 people tracking this event on RA.",
+      "curatedNote": "485+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "ORIGIN",
       "address": "DTLA, Los Angeles",
@@ -225,7 +152,7 @@
       "hype": {
         "score": 90,
         "tier": "critical",
-        "rsvpCount": 483,
+        "rsvpCount": 485,
         "velocityLabel": "+41/hr",
         "sourceMentions": 2,
         "capacityPct": 86,
@@ -244,74 +171,6 @@
         {
           "name": "Resident Advisor",
           "url": "https://ra.co/events/2593373",
-          "kind": "primary"
-        },
-        {
-          "name": "Resident Advisor (IG)",
-          "handle": "@resident_advisor",
-          "url": "https://www.instagram.com/resident_advisor/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@resident_advisor",
-        "url": "https://www.instagram.com/resident_advisor/",
-        "label": "Resident Advisor (IG)"
-      }
-    },
-    {
-      "id": "ra-2538327",
-      "slug": "ra-signal-nyd-plo-man-scotia-atrevido-mez-monty-2538327",
-      "title": "SIGNAL NYD: PLO Man // Scotia // Atrevido // Mez Monty",
-      "summary": "A strong start to the year from queer underground SIGNAL, with heavy-hitters PLO Man, Scotia, Atrevido and resident Mez Monty exploring the intersections of psychedelic acid and sensual house.",
-      "curatedNote": "Resident Advisor Editor Pick",
-      "category": "warehouse",
-      "venueName": "TBA",
-      "address": "DTLA, Los Angeles",
-      "neighborhood": "dtla",
-      "subNeighborhood": "DTLA",
-      "lat": 34.04102,
-      "lng": -118.23662,
-      "startIso": "2027-01-01T23:00:00-08:00",
-      "endIso": "2027-01-02T07:00:00-08:00",
-      "priceLabel": "Ticketed (RA)",
-      "ageOrFormat": "21+",
-      "lineup": [
-        "PLO Man",
-        "Scotia",
-        "Atrevido",
-        "Mez Monty"
-      ],
-      "source": "Resident Advisor",
-      "parentUrl": "https://ra.co/events/2538327",
-      "flyerUrl": "https://images.ra.co/595942e7176b23fa8e2dd919540d9b67fc511b9d.jpg",
-      "tags": [
-        "RA Live",
-        "DTLA",
-        "PLO Man"
-      ],
-      "hype": {
-        "score": 89,
-        "tier": "high",
-        "rsvpCount": 369,
-        "velocityLabel": "+31/hr",
-        "sourceMentions": 2,
-        "capacityPct": 85,
-        "sparkline": [
-          45,
-          52,
-          60,
-          67,
-          74,
-          82,
-          89
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Resident Advisor",
-          "url": "https://ra.co/events/2538327",
           "kind": "primary"
         },
         {
@@ -545,8 +404,8 @@
       "hype": {
         "score": 89,
         "tier": "high",
-        "rsvpCount": 286,
-        "velocityLabel": "+24/hr",
+        "rsvpCount": 298,
+        "velocityLabel": "+25/hr",
         "sourceMentions": 2,
         "capacityPct": 85,
         "sparkline": [
@@ -721,39 +580,39 @@
       }
     },
     {
-      "id": "19hz-20270101-free-dance-party-w-dj-burg",
-      "slug": "19hz-free-dance-party-w-dj-burgers-0101",
-      "title": "Free Dance Party w/ DJ Burgers",
-      "summary": "funk, disco night at Zebulon (Frogtown). Tracked via 19hz.info SoCal.",
-      "curatedNote": "Sound: funk, disco",
-      "category": "live_music",
-      "venueName": "Zebulon",
-      "address": "2478 Fletcher Dr, Frogtown",
-      "neighborhood": "eastside",
-      "subNeighborhood": "Frogtown",
-      "lat": 34.1066,
-      "lng": -118.2469,
-      "startIso": "2027-01-01T00:15:00-08:00",
-      "priceLabel": "free",
+      "id": "ra-2611576",
+      "slug": "ra-incognito-presents-joyhauser-4-hour-set-newty-b3b-alan2--2611576",
+      "title": "INCOGNITO presents Joyhauser (4-Hour Set), Newty b3b Alan2 b3b Jac Adler",
+      "summary": "Resident Advisor LA listing featuring Joyhauser, Newty at TBA - Los Angeles (DTLA). 251 people tracking this event on RA.",
+      "category": "warehouse",
+      "venueName": "TBA - Los Angeles",
+      "address": "DTLA, Los Angeles",
+      "neighborhood": "dtla",
+      "subNeighborhood": "DTLA",
+      "lat": 34.04263,
+      "lng": -118.23724,
+      "startIso": "2027-01-15T23:00:00-08:00",
+      "endIso": "2027-01-16T05:00:00-08:00",
+      "priceLabel": "$20–$50",
       "ageOrFormat": "21+",
       "lineup": [
-        "Free Dance Party",
-        "DJ Burgers"
+        "Joyhauser",
+        "Newty"
       ],
-      "source": "19hz.info",
-      "parentUrl": "https://dice.fm/event/6b05e68e5628a40001f9b36f",
-      "flyerUrl": "https://dice-media.imgix.net/attachments/2026-12-16/27e33bea-1c43-41fc-9614-69e452cd5364.jpg?rect=0%2C506%2C1555%2C933&w=1300&h=630&auto=compress",
+      "source": "Resident Advisor",
+      "parentUrl": "https://ra.co/events/2611576",
+      "flyerUrl": "https://images.ra.co/a7bbdd000cbe897ed17a24ea7e7316872651e213.jpg",
       "tags": [
-        "19hz Live",
-        "funk",
-        "21+"
+        "RA Live",
+        "DTLA",
+        "Joyhauser"
       ],
       "hype": {
-        "score": 86,
+        "score": 88,
         "tier": "high",
-        "rsvpCount": 260,
-        "velocityLabel": "+22/hr",
-        "sourceMentions": 2,
+        "rsvpCount": 251,
+        "velocityLabel": "+21/hr",
+        "sourceMentions": 3,
         "capacityPct": 83,
         "sparkline": [
           42,
@@ -768,21 +627,21 @@
       "realEvent": true,
       "sources": [
         {
-          "name": "19hz.info",
-          "url": "https://dice.fm/event/6b05e68e5628a40001f9b36f",
+          "name": "Resident Advisor",
+          "url": "https://ra.co/events/2611576",
           "kind": "primary"
         },
         {
-          "name": "Zebulon LA (IG)",
-          "handle": "@zebulonla",
-          "url": "https://www.instagram.com/zebulonla/",
+          "name": "INCOGNITO LA (IG)",
+          "handle": "@incognito_la",
+          "url": "https://www.instagram.com/incognito_la/",
           "kind": "instagram"
         }
       ],
       "instagramPost": {
-        "handle": "@zebulonla",
-        "url": "https://www.instagram.com/zebulonla/",
-        "label": "Zebulon LA (IG)"
+        "handle": "@incognito_la",
+        "url": "https://www.instagram.com/incognito_la/",
+        "label": "INCOGNITO LA (IG)"
       }
     },
     {
@@ -984,8 +843,8 @@
       "id": "ra-2603681",
       "slug": "ra-work-presents-ann-sera-j-alex-casillas-2603681",
       "title": "WORK presents: ANNĒ, Sera J, & Alex Casillas",
-      "summary": "Resident Advisor LA listing featuring ANNĒ, Sera J, Alex Casillas at TBA - Los Angeles (DTLA). 332 people tracking this event on RA.",
-      "curatedNote": "332+ RSVPs & interested on Resident Advisor.",
+      "summary": "Resident Advisor LA listing featuring ANNĒ, Sera J, Alex Casillas at TBA - Los Angeles (DTLA). 335 people tracking this event on RA.",
+      "curatedNote": "335+ RSVPs & interested on Resident Advisor.",
       "category": "warehouse",
       "venueName": "TBA - Los Angeles",
       "address": "DTLA, Los Angeles",
@@ -1013,7 +872,7 @@
       "hype": {
         "score": 86,
         "tier": "high",
-        "rsvpCount": 332,
+        "rsvpCount": 335,
         "velocityLabel": "+28/hr",
         "sourceMentions": 2,
         "capacityPct": 83,
@@ -1115,71 +974,6 @@
         "handle": "@thebellwetherla",
         "url": "https://www.instagram.com/thebellwetherla/",
         "label": "The Bellwether (IG)"
-      }
-    },
-    {
-      "id": "ra-2611576",
-      "slug": "ra-incognito-presents-joyhauser-4-hour-set-newty-b3b-alan2--2611576",
-      "title": "INCOGNITO presents Joyhauser (4-Hour Set), Newty b3b Alan2 b3b Jac Adler",
-      "summary": "Resident Advisor LA listing featuring Joyhauser, Newty at TBA - Los Angeles (DTLA). 250 people tracking this event on RA.",
-      "category": "warehouse",
-      "venueName": "TBA - Los Angeles",
-      "address": "DTLA, Los Angeles",
-      "neighborhood": "dtla",
-      "subNeighborhood": "DTLA",
-      "lat": 34.04263,
-      "lng": -118.23724,
-      "startIso": "2027-01-15T23:00:00-08:00",
-      "endIso": "2027-01-16T05:00:00-08:00",
-      "priceLabel": "$20–$50",
-      "ageOrFormat": "21+",
-      "lineup": [
-        "Joyhauser",
-        "Newty"
-      ],
-      "source": "Resident Advisor",
-      "parentUrl": "https://ra.co/events/2611576",
-      "flyerUrl": "https://images.ra.co/a7bbdd000cbe897ed17a24ea7e7316872651e213.jpg",
-      "tags": [
-        "RA Live",
-        "DTLA",
-        "Joyhauser"
-      ],
-      "hype": {
-        "score": 86,
-        "tier": "high",
-        "rsvpCount": 250,
-        "velocityLabel": "+21/hr",
-        "sourceMentions": 2,
-        "capacityPct": 83,
-        "sparkline": [
-          42,
-          49,
-          57,
-          64,
-          71,
-          79,
-          86
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Resident Advisor",
-          "url": "https://ra.co/events/2611576",
-          "kind": "primary"
-        },
-        {
-          "name": "INCOGNITO LA (IG)",
-          "handle": "@incognito_la",
-          "url": "https://www.instagram.com/incognito_la/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@incognito_la",
-        "url": "https://www.instagram.com/incognito_la/",
-        "label": "INCOGNITO LA (IG)"
       }
     },
     {
@@ -2433,7 +2227,7 @@
       "id": "ra-2589101",
       "slug": "ra-dixon-maceo-plex-mano-le-tough-2589101",
       "title": "Dixon / Maceo Plex / Mano Le Tough",
-      "summary": "Resident Advisor LA listing featuring Dixon, Maceo Plex, Mano Le Tough at East End Studios - Mission Campus (DTLA). 183 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring Dixon, Maceo Plex, Mano Le Tough at East End Studios - Mission Campus (DTLA). 194 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "East End Studios - Mission Campus",
       "address": "2233 Jesse St, Los Angeles, CA 90023",
@@ -2461,7 +2255,7 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 183,
+        "rsvpCount": 194,
         "velocityLabel": "+16/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
@@ -2499,7 +2293,7 @@
       "id": "ra-2610259",
       "slug": "ra-voltique-new-year-sam-wolfe-2610259",
       "title": "VOLTIQUE NEW YEAR: Sam Wolfe",
-      "summary": "Resident Advisor LA listing featuring Sam Wolfe, BUCK/OFF, Nic Jericho at TBA - DTLA (DTLA). 163 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring Sam Wolfe, BUCK/OFF, Nic Jericho at TBA - DTLA (DTLA). 170 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "TBA - DTLA",
       "address": "DTLA, Los Angeles",
@@ -2527,7 +2321,7 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 163,
+        "rsvpCount": 170,
         "velocityLabel": "+14/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
@@ -3212,71 +3006,6 @@
       }
     },
     {
-      "id": "dynasty-frank-fest-w-every-place-i-c-17-19",
-      "slug": "dynasty-frank-fest-w-every-place-i-cry-wolves-",
-      "title": "FRANK FEST! w/ Every Place I Cry, Wolves of Glendale, and NJOY!",
-      "summary": "Live alt-comedy & variety at Dynasty Typewriter at the historic Hayworth Theatre in Westlake. Doors 6:00 pm, Show 7:00 pm.",
-      "curatedNote": "Historic Hayworth Theatre · 18+ alt-comedy room with vintage theater seating & concessions.",
-      "category": "comedy",
-      "venueName": "Dynasty Typewriter",
-      "address": "2511 Wilshire Blvd, Westlake",
-      "neighborhood": "midcity",
-      "subNeighborhood": "Westlake",
-      "lat": 34.0604,
-      "lng": -118.2801,
-      "startIso": "2027-01-07T19:00:00-08:00",
-      "priceLabel": "$20–$30 · Dynasty",
-      "ageOrFormat": "18+ · Alt-Comedy",
-      "lineup": [
-        "FRANK FEST! w/ Every Place I Cry, Wolves of Glendale, and NJOY!",
-        "Dynasty Typewriter"
-      ],
-      "source": "Dynasty Typewriter",
-      "parentUrl": "https://calendar.dynastytypewriter.com/shows/frank-fest-w-every-place-i-cry-wolves-of-glendale-and-njoy-07-jan",
-      "flyerUrl": "https://cdn.prod.website-files.com/69f4d33aacf51396ee9e3cf8/6b25cc87141d24bfd1e2d3b8_01.07_FrankFest_1x1.jpeg",
-      "tags": [
-        "Dynasty Typewriter",
-        "Alt-Comedy",
-        "Westlake"
-      ],
-      "hype": {
-        "score": 81,
-        "tier": "high",
-        "rsvpCount": 210,
-        "velocityLabel": "+18/hr",
-        "sourceMentions": 2,
-        "capacityPct": 78,
-        "sparkline": [
-          37,
-          44,
-          52,
-          59,
-          66,
-          74,
-          81
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "Dynasty Typewriter",
-          "url": "https://calendar.dynastytypewriter.com/shows/frank-fest-w-every-place-i-cry-wolves-of-glendale-and-njoy-07-jan",
-          "kind": "primary"
-        },
-        {
-          "name": "Dynasty Typewriter (IG)",
-          "handle": "@dynastytypewriter",
-          "url": "https://www.instagram.com/dynastytypewriter/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@dynastytypewriter",
-        "url": "https://www.instagram.com/dynastytypewriter/",
-        "label": "Dynasty Typewriter (IG)"
-      }
-    },
-    {
       "id": "lodgeroom-36638",
       "slug": "lodgeroom-myveronica",
       "title": "MyVeronica",
@@ -3341,6 +3070,71 @@
         "handle": "@lodgeroom",
         "url": "https://www.instagram.com/lodgeroom/",
         "label": "Lodge Room HLP (IG)"
+      }
+    },
+    {
+      "id": "dynasty-frank-fest-w-every-place-i-c-17-19",
+      "slug": "dynasty-frank-fest-w-every-place-i-cry-wolves-",
+      "title": "FRANK FEST! w/ Every Place I Cry, Wolves of Glendale, and NJOY!",
+      "summary": "Live alt-comedy & variety at Dynasty Typewriter at the historic Hayworth Theatre in Westlake. Doors 6:00 pm, Show 7:00 pm.",
+      "curatedNote": "Historic Hayworth Theatre · 18+ alt-comedy room with vintage theater seating & concessions.",
+      "category": "comedy",
+      "venueName": "Dynasty Typewriter",
+      "address": "2511 Wilshire Blvd, Westlake",
+      "neighborhood": "midcity",
+      "subNeighborhood": "Westlake",
+      "lat": 34.0604,
+      "lng": -118.2801,
+      "startIso": "2027-01-07T19:00:00-08:00",
+      "priceLabel": "$20–$30 · Dynasty",
+      "ageOrFormat": "18+ · Alt-Comedy",
+      "lineup": [
+        "FRANK FEST! w/ Every Place I Cry, Wolves of Glendale, and NJOY!",
+        "Dynasty Typewriter"
+      ],
+      "source": "Dynasty Typewriter",
+      "parentUrl": "https://calendar.dynastytypewriter.com/shows/frank-fest-w-every-place-i-cry-wolves-of-glendale-and-njoy-07-jan",
+      "flyerUrl": "https://cdn.prod.website-files.com/69f4d33aacf51396ee9e3cf8/6b25cc87141d24bfd1e2d3b8_01.07_FrankFest_1x1.jpeg",
+      "tags": [
+        "Dynasty Typewriter",
+        "Alt-Comedy",
+        "Westlake"
+      ],
+      "hype": {
+        "score": 81,
+        "tier": "high",
+        "rsvpCount": 210,
+        "velocityLabel": "+18/hr",
+        "sourceMentions": 2,
+        "capacityPct": 78,
+        "sparkline": [
+          37,
+          44,
+          52,
+          59,
+          66,
+          74,
+          81
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Dynasty Typewriter",
+          "url": "https://calendar.dynastytypewriter.com/shows/frank-fest-w-every-place-i-cry-wolves-of-glendale-and-njoy-07-jan",
+          "kind": "primary"
+        },
+        {
+          "name": "Dynasty Typewriter (IG)",
+          "handle": "@dynastytypewriter",
+          "url": "https://www.instagram.com/dynastytypewriter/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@dynastytypewriter",
+        "url": "https://www.instagram.com/dynastytypewriter/",
+        "label": "Dynasty Typewriter (IG)"
       }
     },
     {
@@ -3762,7 +3556,7 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 214,
+        "rsvpCount": 215,
         "velocityLabel": "+18/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
@@ -4141,7 +3935,7 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 195,
+        "rsvpCount": 204,
         "velocityLabel": "+17/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
@@ -4556,7 +4350,7 @@
       "id": "ra-2595215",
       "slug": "ra-nocturna-2595215",
       "title": "Nocturna",
-      "summary": "Resident Advisor LA listing featuring Per Hammar, Truncate, Madeline (Chi), Swan Drama at TBA - DTLA (DTLA). 215 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring Per Hammar, Truncate, Madeline (Chi), Swan Drama at TBA - DTLA (DTLA). 216 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "TBA - DTLA",
       "address": "DTLA, Los Angeles",
@@ -4587,7 +4381,7 @@
       "hype": {
         "score": 81,
         "tier": "high",
-        "rsvpCount": 215,
+        "rsvpCount": 216,
         "velocityLabel": "+18/hr",
         "sourceMentions": 2,
         "capacityPct": 78,
@@ -5448,210 +5242,6 @@
       ]
     },
     {
-      "id": "19hz-20270101-sonara-official-nye-afterp",
-      "slug": "19hz-sonara-official-nye-afterparty-j-0101",
-      "title": "Sonara - Official Nye Afterparty: Jenia Tarsol, L'core, Randoree, Dahaman",
-      "summary": "progressive house, tech house night at Community Berlin (DTLA). Tracked via 19hz.info SoCal.",
-      "curatedNote": "Sound: progressive house, tech house",
-      "category": "party_social",
-      "venueName": "Community Berlin",
-      "address": "Los Angeles",
-      "neighborhood": "dtla",
-      "subNeighborhood": "DTLA",
-      "lat": 34.03742,
-      "lng": -118.23764,
-      "startIso": "2027-01-01T02:00:00-08:00",
-      "priceLabel": "$96",
-      "ageOrFormat": "21+",
-      "lineup": [
-        "L'core",
-        "Randoree",
-        "Dahaman"
-      ],
-      "source": "19hz.info",
-      "parentUrl": "https://dice.fm/event/okeaey-sonara-official-after-jenia-tarsol-31st-dec-berlin-community-north-hollywood-tickets?sharer_id=5b6de6c9e204510e0019e068&_branch_match_id=794352265854849085&utm_source=dice&utm_campaign=event_share&utm_medium=event_share&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fcISi0wdDPzzbRMsi%2FOSCxKLYrPTLE1TTJLSTVLtkw1MjAxNTRINTAwtEw1MLNQqytKTUstKsrMS49PKsovL04tsnXOKMrPTQUA0%2B4t0l0AAAA%3D&lng=en-US",
-      "flyerUrl": "https://dice-media.imgix.net/attachments/2026-12-30/e68a57c3-a076-4339-ab74-5736c7745443.jpg?rect=0%2C612%2C3060%2C1836&w=1300&h=630&auto=compress",
-      "tags": [
-        "19hz Live",
-        "progressive house",
-        "21+"
-      ],
-      "hype": {
-        "score": 75,
-        "tier": "high",
-        "rsvpCount": 120,
-        "velocityLabel": "+10/hr",
-        "sourceMentions": 3,
-        "capacityPct": 72,
-        "sparkline": [
-          31,
-          38,
-          46,
-          53,
-          60,
-          68,
-          75
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "19hz.info",
-          "url": "https://dice.fm/event/okeaey-sonara-official-after-jenia-tarsol-31st-dec-berlin-community-north-hollywood-tickets?sharer_id=5b6de6c9e204510e0019e068&_branch_match_id=794352265854849085&utm_source=dice&utm_campaign=event_share&utm_medium=event_share&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fcISi0wdDPzzbRMsi%2FOSCxKLYrPTLE1TTJLSTVLtkw1MjAxNTRINTAwtEw1MLNQqytKTUstKsrMS49PKsovL04tsnXOKMrPTQUA0%2B4t0l0AAAA%3D&lng=en-US",
-          "kind": "primary"
-        },
-        {
-          "name": "Event Link",
-          "url": "https://www.instagram.com/thecommunityberlin/reel/Dhl2_Uwu4CA/",
-          "kind": "aggregator"
-        },
-        {
-          "name": "Restless Nites LA (IG)",
-          "handle": "@restlessnites",
-          "url": "https://www.instagram.com/restlessnites/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@restlessnites",
-        "url": "https://www.instagram.com/restlessnites/",
-        "label": "Restless Nites LA (IG)"
-      }
-    },
-    {
-      "id": "19hz-20270101-morning-afters",
-      "slug": "19hz-morning-afters-0101",
-      "title": "Morning Afters",
-      "summary": "house, hip-hop night at TBA (DTLA) presented by under_groundla. Tracked via 19hz.info SoCal.",
-      "curatedNote": "Presented by under_groundla · house, hip-hop.",
-      "category": "warehouse",
-      "venueName": "TBA",
-      "address": "Los Angeles",
-      "neighborhood": "dtla",
-      "subNeighborhood": "DTLA",
-      "lat": 34.03853,
-      "lng": -118.23489,
-      "startIso": "2027-01-01T03:00:00-08:00",
-      "priceLabel": "$10 pwyc",
-      "ageOrFormat": "21+",
-      "lineup": [
-        "Morning Afters"
-      ],
-      "source": "19hz.info",
-      "parentUrl": "https://posh.vip/e/morning-afters",
-      "flyerUrl": "",
-      "tags": [
-        "19hz Live",
-        "house",
-        "21+"
-      ],
-      "hype": {
-        "score": 75,
-        "tier": "high",
-        "rsvpCount": 120,
-        "velocityLabel": "+10/hr",
-        "sourceMentions": 3,
-        "capacityPct": 72,
-        "sparkline": [
-          31,
-          38,
-          46,
-          53,
-          60,
-          68,
-          75
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "19hz.info",
-          "url": "https://posh.vip/e/morning-afters",
-          "kind": "primary"
-        },
-        {
-          "name": "Event Link",
-          "url": "https://www.instagram.com/under_groundla",
-          "kind": "aggregator"
-        },
-        {
-          "name": "Restless Nites LA (IG)",
-          "handle": "@restlessnites",
-          "url": "https://www.instagram.com/restlessnites/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@restlessnites",
-        "url": "https://www.instagram.com/restlessnites/",
-        "label": "Restless Nites LA (IG)"
-      }
-    },
-    {
-      "id": "19hz-20270101-afters-tooneyverse",
-      "slug": "19hz-afters-tooneyverse-0101",
-      "title": "Afters @ Tooneyverse",
-      "summary": "hip-hop, house, club night at Tooneyverse (DTLA). Tracked via 19hz.info SoCal.",
-      "curatedNote": "Sound: hip-hop, house, club",
-      "category": "warehouse",
-      "venueName": "Tooneyverse",
-      "address": "Los Angeles",
-      "neighborhood": "dtla",
-      "subNeighborhood": "DTLA",
-      "lat": 34.03998,
-      "lng": -118.23229,
-      "startIso": "2027-01-01T05:00:00-08:00",
-      "priceLabel": "$15+",
-      "ageOrFormat": "21+",
-      "lineup": [
-        "Afters @ Tooneyverse"
-      ],
-      "source": "19hz.info",
-      "parentUrl": "https://fka.social/events/afters-tooneyverse-2027-01-01",
-      "flyerUrl": "https://base44.app/api/apps/6b2d7baf6c60933c17f7f724/files/mp/public/6b2d7baf6c60933c17f7f724/0824728d4df00bd9a3de88179d1c60ec_301A52D5-092D-4402-9F30-E4CC5C5FBF64.PNG",
-      "tags": [
-        "19hz Live",
-        "hip-hop",
-        "21+"
-      ],
-      "hype": {
-        "score": 75,
-        "tier": "high",
-        "rsvpCount": 120,
-        "velocityLabel": "+10/hr",
-        "sourceMentions": 2,
-        "capacityPct": 72,
-        "sparkline": [
-          31,
-          38,
-          46,
-          53,
-          60,
-          68,
-          75
-        ]
-      },
-      "realEvent": true,
-      "sources": [
-        {
-          "name": "19hz.info",
-          "url": "https://fka.social/events/afters-tooneyverse-2027-01-01",
-          "kind": "primary"
-        },
-        {
-          "name": "Restless Nites LA (IG)",
-          "handle": "@restlessnites",
-          "url": "https://www.instagram.com/restlessnites/",
-          "kind": "instagram"
-        }
-      ],
-      "instagramPost": {
-        "handle": "@restlessnites",
-        "url": "https://www.instagram.com/restlessnites/",
-        "label": "Restless Nites LA (IG)"
-      }
-    },
-    {
       "id": "19hz-20270101-dj-ruff-albina-van-jaime-n",
       "slug": "19hz-dj-ruff-albina-van-jaime-narvaez-0101",
       "title": "DJ Ruff, Albina Van, Jaime Narvaez, Lavenge, Chamoy Baby",
@@ -5927,6 +5517,70 @@
           "name": "Facebook Event",
           "url": "https://www.facebook.com/events/1250990663919592/",
           "kind": "aggregator"
+        },
+        {
+          "name": "Restless Nites LA (IG)",
+          "handle": "@restlessnites",
+          "url": "https://www.instagram.com/restlessnites/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@restlessnites",
+        "url": "https://www.instagram.com/restlessnites/",
+        "label": "Restless Nites LA (IG)"
+      }
+    },
+    {
+      "id": "19hz-20270101-black-house-radio-new-year",
+      "slug": "19hz-black-house-radio-new-year-s-day-0101",
+      "title": "Black House Radio: New Year's Day",
+      "summary": "house night at Animal La (DTLA) presented by Black House Radio, Animal La. Tracked via 19hz.info SoCal.",
+      "curatedNote": "Presented by Black House Radio, Animal La · house.",
+      "category": "warehouse",
+      "venueName": "Animal La",
+      "address": "Los Angeles",
+      "neighborhood": "dtla",
+      "subNeighborhood": "DTLA",
+      "lat": 34.04076,
+      "lng": -118.2321,
+      "startIso": "2027-01-01T14:00:00-08:00",
+      "priceLabel": "$17.05",
+      "ageOrFormat": "21+",
+      "lineup": [
+        "Black House Radio: New Year's Day"
+      ],
+      "source": "19hz.info",
+      "parentUrl": "https://ra.co/events/2611338",
+      "flyerUrl": "",
+      "tags": [
+        "19hz Live",
+        "house",
+        "21+"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 120,
+        "velocityLabel": "+10/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "19hz.info",
+          "url": "https://ra.co/events/2611338",
+          "kind": "primary"
         },
         {
           "name": "Restless Nites LA (IG)",
@@ -6846,7 +6500,7 @@
       "lng": -118.29432,
       "startIso": "2027-01-02T21:00:00.000Z",
       "endIso": "2027-01-02T23:00:00.000Z",
-      "priceLabel": "Free w/ RSVP (2 left)",
+      "priceLabel": "Free w/ RSVP",
       "ageOrFormat": "RSVP Only",
       "lineup": [
         "Persimmon Season Social Club"
@@ -6861,8 +6515,8 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 98,
-        "velocityLabel": "+8/hr",
+        "rsvpCount": 101,
+        "velocityLabel": "+9/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
         "sparkline": [
@@ -6888,7 +6542,7 @@
       "id": "ra-2611199",
       "slug": "ra-sunday-sessions-la-vinyl-only-2611199",
       "title": "Sunday Sessions LA (Vinyl Only)",
-      "summary": "Resident Advisor LA listing featuring Halo Varga at Apotheke (Chinatown). 115 people tracking this event on RA.",
+      "summary": "Resident Advisor LA listing featuring Halo Varga at Apotheke (Chinatown). 119 people tracking this event on RA.",
       "category": "warehouse",
       "venueName": "Apotheke",
       "address": "1746 N Spring St, Chinatown",
@@ -6914,7 +6568,7 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 115,
+        "rsvpCount": 119,
         "velocityLabel": "+10/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
@@ -7303,7 +6957,7 @@
       "id": "ra-2580639",
       "slug": "ra-intro-to-djing-with-miles-otway-2580639",
       "title": "Intro to DJing with Miles Otway",
-      "summary": "Upcoming Los Angeles club & nightlife event at IO Music Academy LA via Resident Advisor (109 interested).",
+      "summary": "Upcoming Los Angeles club & nightlife event at IO Music Academy LA via Resident Advisor (111 interested).",
       "category": "warehouse",
       "venueName": "IO Music Academy LA",
       "address": "6021 Hollywood Blvd, Hollywood",
@@ -7326,7 +6980,7 @@
       "hype": {
         "score": 75,
         "tier": "high",
-        "rsvpCount": 109,
+        "rsvpCount": 111,
         "velocityLabel": "+9/hr",
         "sourceMentions": 2,
         "capacityPct": 72,
@@ -7813,6 +7467,70 @@
       ]
     },
     {
+      "id": "ra-2601179",
+      "slug": "ra-midnight-lovers-with-eli-escobar-2601179",
+      "title": "Midnight Lovers with Eli Escobar",
+      "summary": "Resident Advisor LA listing featuring Eli Escobar at TBA - Downtown Los Angeles (DTLA). 112 people tracking this event on RA.",
+      "category": "warehouse",
+      "venueName": "TBA - Downtown Los Angeles",
+      "address": "DTLA, Los Angeles",
+      "neighborhood": "dtla",
+      "subNeighborhood": "DTLA",
+      "lat": 34.03963,
+      "lng": -118.23686,
+      "startIso": "2027-01-16T23:00:00-08:00",
+      "endIso": "2027-01-17T06:00:00-08:00",
+      "priceLabel": "$20–$40",
+      "ageOrFormat": "21+",
+      "lineup": [
+        "Eli Escobar"
+      ],
+      "source": "Resident Advisor",
+      "parentUrl": "https://ra.co/events/2601179",
+      "flyerUrl": "https://images.ra.co/2b86b406589b4919ae8e22514afca77337459170.png",
+      "tags": [
+        "RA Live",
+        "DTLA",
+        "Eli Escobar"
+      ],
+      "hype": {
+        "score": 75,
+        "tier": "high",
+        "rsvpCount": 112,
+        "velocityLabel": "+10/hr",
+        "sourceMentions": 2,
+        "capacityPct": 72,
+        "sparkline": [
+          31,
+          38,
+          46,
+          53,
+          60,
+          68,
+          75
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Resident Advisor",
+          "url": "https://ra.co/events/2601179",
+          "kind": "primary"
+        },
+        {
+          "name": "Midnight Lovers (IG)",
+          "handle": "@midnightloversla",
+          "url": "https://www.instagram.com/midnightloversla/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@midnightloversla",
+        "url": "https://www.instagram.com/midnightloversla/",
+        "label": "Midnight Lovers (IG)"
+      }
+    },
+    {
       "id": "luma-evt-XiewT4lOnHBEes6",
       "slug": "luma-alo-wellness-club-1-hotel-west-hollywood-new-moon-sound-",
       "title": "ALO Wellness Club + 1 Hotel West Hollywood: New Moon Sound Bath with Susy Markoe Schieffelin",
@@ -7891,7 +7609,7 @@
       "lng": -118.22963,
       "startIso": "2027-01-23T18:00:00.000Z",
       "endIso": "2027-01-23T20:00:00.000Z",
-      "priceLabel": "Free (Approval) (11 left)",
+      "priceLabel": "Free (Approval) (10 left)",
       "ageOrFormat": "RSVP Only",
       "lineup": [
         "Clinton Suh"
@@ -8210,6 +7928,254 @@
         "handle": "@ai_losangeles",
         "url": "https://www.instagram.com/ai_losangeles/",
         "label": "AI LA (IG)"
+      }
+    },
+    {
+      "id": "timeout-bob-baker-s-nutcracker",
+      "slug": "timeout-bob-baker-s-nutcracker",
+      "title": "Bob Baker’s ‘Nutcracker’",
+      "summary": "The beloved Bob Baker Marionette Theater is back with its annual holiday production, which dates back to 1969. This year, the puppet-filled play is returning to the Sierra Madre Playhouse. From just after Thanksgiving through the beginning of the year, you can",
+      "curatedNote": "Editorial highlight in Time Out Los Angeles Weekend Picks.",
+      "category": "outdoors",
+      "venueName": "Sierra Madre",
+      "address": "Sierra Madre",
+      "neighborhood": "dtla",
+      "subNeighborhood": "DTLA",
+      "lat": 34.04153,
+      "lng": -118.23824,
+      "startIso": "2027-01-03T23:59:59-08:00",
+      "priceLabel": "Ticketed (See Link)",
+      "ageOrFormat": "All Ages",
+      "lineup": [],
+      "source": "Time Out LA",
+      "parentUrl": "https://www.timeout.com/los-angeles/theater/bob-bakers-nutcracker",
+      "flyerUrl": "https://media.timeout.com/images/105945024/750/422/image.jpg",
+      "tags": [
+        "Time Out LA",
+        "Puppet shows",
+        "Sierra Madre"
+      ],
+      "hype": {
+        "score": 73,
+        "tier": "elevated",
+        "rsvpCount": 140,
+        "velocityLabel": "+12/hr",
+        "sourceMentions": 2,
+        "capacityPct": 70,
+        "sparkline": [
+          29,
+          36,
+          44,
+          51,
+          58,
+          66,
+          73
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Time Out LA",
+          "url": "https://www.timeout.com/los-angeles/theater/bob-bakers-nutcracker",
+          "kind": "primary"
+        },
+        {
+          "name": "Time Out LA (IG)",
+          "handle": "@timeoutla",
+          "url": "https://www.instagram.com/timeoutla/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@timeoutla",
+        "url": "https://www.instagram.com/timeoutla/",
+        "label": "Time Out LA (IG)"
+      }
+    },
+    {
+      "id": "timeout-holiday-ice-rink-pershing-square",
+      "slug": "timeout-holiday-ice-rink-pershing-square",
+      "title": "Holiday Ice Rink Pershing Square",
+      "summary": "L.A. doesn't typically seem like much of a winter wonderland, until, that is, you create an ice skating rink right in the midst of Downtown skyscrapers. Come glide around and pretend there's snow on the ground at Pershing Square's outdoor holiday skating rink.",
+      "curatedNote": "Editorial highlight in Time Out Los Angeles Weekend Picks.",
+      "category": "outdoors",
+      "venueName": "Downtown Financial District",
+      "address": "Downtown Financial District",
+      "neighborhood": "dtla",
+      "subNeighborhood": "DTLA",
+      "lat": 34.03966,
+      "lng": -118.23984,
+      "startIso": "2027-01-03T23:59:59-08:00",
+      "priceLabel": "Ticketed (See Link)",
+      "ageOrFormat": "All Ages",
+      "lineup": [],
+      "source": "Time Out LA",
+      "parentUrl": "https://www.timeout.com/los-angeles/things-to-do/holiday-ice-rink-pershing-square",
+      "flyerUrl": "https://media.timeout.com/images/105555603/750/422/image.jpg",
+      "tags": [
+        "Time Out LA",
+        "Things to do",
+        "Ice skating"
+      ],
+      "hype": {
+        "score": 73,
+        "tier": "elevated",
+        "rsvpCount": 140,
+        "velocityLabel": "+12/hr",
+        "sourceMentions": 2,
+        "capacityPct": 70,
+        "sparkline": [
+          29,
+          36,
+          44,
+          51,
+          58,
+          66,
+          73
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Time Out LA",
+          "url": "https://www.timeout.com/los-angeles/things-to-do/holiday-ice-rink-pershing-square",
+          "kind": "primary"
+        },
+        {
+          "name": "Time Out LA (IG)",
+          "handle": "@timeoutla",
+          "url": "https://www.instagram.com/timeoutla/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@timeoutla",
+        "url": "https://www.instagram.com/timeoutla/",
+        "label": "Time Out LA (IG)"
+      }
+    },
+    {
+      "id": "timeout-l-a-kings-holiday-ice",
+      "slug": "timeout-l-a-kings-holiday-ice",
+      "title": "L.A. Kings Holiday Ice",
+      "summary": "The annual L.A. Kings ice skating rink presented by Coca-Cola once again returns to L.A. Live—now with a holiday village alongside the rink. Skate around the dazzling Christmas tree that stands in the middle of the outdoor rink, and take in an LED holiday ligh",
+      "curatedNote": "Editorial highlight in Time Out Los Angeles Weekend Picks.",
+      "category": "outdoors",
+      "venueName": "South Park",
+      "address": "South Park",
+      "neighborhood": "dtla",
+      "subNeighborhood": "DTLA",
+      "lat": 34.03944,
+      "lng": -118.2384,
+      "startIso": "2027-01-03T23:59:59-08:00",
+      "priceLabel": "Ticketed (See Link)",
+      "ageOrFormat": "All Ages",
+      "lineup": [],
+      "source": "Time Out LA",
+      "parentUrl": "https://www.timeout.com/los-angeles/things-to-do/l-a-kings-holiday-ice",
+      "flyerUrl": "https://media.timeout.com/images/105319625/750/422/image.jpg",
+      "tags": [
+        "Time Out LA",
+        "Things to do",
+        "Ice skating"
+      ],
+      "hype": {
+        "score": 73,
+        "tier": "elevated",
+        "rsvpCount": 140,
+        "velocityLabel": "+12/hr",
+        "sourceMentions": 2,
+        "capacityPct": 70,
+        "sparkline": [
+          29,
+          36,
+          44,
+          51,
+          58,
+          66,
+          73
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Time Out LA",
+          "url": "https://www.timeout.com/los-angeles/things-to-do/l-a-kings-holiday-ice",
+          "kind": "primary"
+        },
+        {
+          "name": "Time Out LA (IG)",
+          "handle": "@timeoutla",
+          "url": "https://www.instagram.com/timeoutla/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@timeoutla",
+        "url": "https://www.instagram.com/timeoutla/",
+        "label": "Time Out LA (IG)"
+      }
+    },
+    {
+      "id": "timeout-festival-of-lights-at-the-mission-inn",
+      "slug": "timeout-festival-of-lights-at-the-mission-inn",
+      "title": "Festival of Lights at the Mission Inn",
+      "summary": "Riverside's stunningly beautiful Mission Inn is bathed in over 10 million twinkly lights during the annual Festival of Lights, which has lit up the city for more than 30 years now. The free, six-week-long holiday tradition runs from late November to early Janu",
+      "curatedNote": "Editorial highlight in Time Out Los Angeles Weekend Picks.",
+      "category": "outdoors",
+      "venueName": "Inland Empire",
+      "address": "Inland Empire",
+      "neighborhood": "dtla",
+      "subNeighborhood": "DTLA",
+      "lat": 34.04467,
+      "lng": -118.23305,
+      "startIso": "2027-01-03T23:59:59-08:00",
+      "priceLabel": "Free Entry",
+      "ageOrFormat": "All Ages",
+      "lineup": [],
+      "source": "Time Out LA",
+      "parentUrl": "https://www.timeout.com/los-angeles/things-to-do/festival-of-lights-at-the-mission-inn",
+      "flyerUrl": "https://media.timeout.com/images/105719079/750/422/image.jpg",
+      "tags": [
+        "Time Out LA",
+        "Things to do",
+        "Inland Empire"
+      ],
+      "hype": {
+        "score": 73,
+        "tier": "elevated",
+        "rsvpCount": 85,
+        "velocityLabel": "+8/hr",
+        "sourceMentions": 2,
+        "capacityPct": 70,
+        "sparkline": [
+          29,
+          36,
+          44,
+          51,
+          58,
+          66,
+          73
+        ]
+      },
+      "realEvent": true,
+      "sources": [
+        {
+          "name": "Time Out LA",
+          "url": "https://www.timeout.com/los-angeles/things-to-do/festival-of-lights-at-the-mission-inn",
+          "kind": "primary"
+        },
+        {
+          "name": "Time Out LA (IG)",
+          "handle": "@timeoutla",
+          "url": "https://www.instagram.com/timeoutla/",
+          "kind": "instagram"
+        }
+      ],
+      "instagramPost": {
+        "handle": "@timeoutla",
+        "url": "https://www.instagram.com/timeoutla/",
+        "label": "Time Out LA (IG)"
       }
     }
   ]
